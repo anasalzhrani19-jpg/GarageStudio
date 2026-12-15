@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffdf3"><title>Guess the Emoji — Think. Connect. Guess.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#" aria-label="Guess the Emoji home" id="homeLink"><span class="brand-wordmark">GUESS THE EMOJI</span></a></header>
+    <section class="screen active" id="startScreen" aria-labelledby="heroTitle">
+      <div class="hero-copy"><h1 id="heroTitle">Think.<br><em>Connect.</em><br>Guess.</h1><p class="hero-sub">Two, three, sometimes four clues.<br>One idea hiding in plain sight.</p>
+        <div class="hero-actions"><button class="primary-button" id="soloStart">Play solo <span>↗</span></button><button class="secondary-button" id="classStart">Host a round <span>→</span></button></div>
+        <div class="quick-picks"><label>YOUR ROUND <select id="startDifficulty" aria-label="Choose difficulty"><option value="Mixed">Mixed difficulty</option><option>Easy</option><option>Medium</option><option>Hard</option><option>Very Hard</option></select></label><label>THEME <select id="startCategory" aria-label="Choose category"><option>Mixed</option><option>Food</option><option>Movies</option><option>Idioms</option><option>Jobs &amp; Professions</option><option>Places</option><option>Technology</option><option>Actions</option><option>Famous Phrases</option><option>Compound Words</option><option>Concepts</option><option>Situations</option></select></label></div>
+      </div>
+    </section>
+    <section class="screen" id="gameScreen" aria-label="Game">
+      <div class="game-head"><div><div class="eyebrow"><span class="eyebrow-line"></span><span id="modeLabel">SOLO ROUND</span></div><div class="round-meta"><span id="categoryLabel">MIXED</span><span class="meta-dot">·</span><span id="difficultyLabel">EASY</span></div></div><div class="hud"><div class="hud-item timer-hud"><span>TIME</span><strong id="timerValue">00:45</strong></div><div class="hud-item"><span>SCORE</span><strong id="scoreValue">0000</strong></div><div class="hud-item"><span>STREAK</span><strong><span id="streakValue">0</span><small>×</small></strong></div><div class="hud-item progress-hud"><span>ROUND</span><strong id="progressValue">01<span> / 10</span></strong></div></div></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="clue-panel"><div class="clue-topline"><span>DECODE THE CLUE</span></div><div class="emoji-row" id="emojiRow" aria-label="Emoji clue"></div><div class="clue-hint" id="clueHint">What connects these?</div></div>
+      <div class="answer-area"><label for="answerInput">WHAT IS IT?</label><div class="answer-entry"><input id="answerInput" autocomplete="off" placeholder="Type your answer…" aria-describedby="feedback"><button class="guess-button" id="guessBtn">Guess <span>↗</span></button></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="hint-button" id="hintBtn" hidden>Need a hint? <span>↗</span></button><div class="hint-text" id="hintText" aria-live="polite" hidden></div></div>
+      <div class="game-footer"><button class="text-button" id="quitBtn">← Leave round</button><div class="score-key">EASY <b>100</b> <i>·</i> MED <b>200</b> <i>·</i> HARD <b>300</b> <i>·</i> V.HARD <b>400</b></div><button class="text-button reveal-button" id="revealBtn">Reveal answer <span>↗</span></button></div>
+    </section>
+    <section class="screen results-screen" id="resultsScreen" aria-labelledby="resultTitle"><div class="result-kicker">ROUND COMPLETE</div><h2 id="resultTitle">Nice thinking.</h2><p class="result-sub" id="resultSub">Every clue is a new connection.</p><div class="result-score"><span>FINAL SCORE</span><strong id="finalScore">0000</strong></div><div class="result-stats"><div><span>CORRECT</span><strong id="correctStat">0 / 10</strong></div><div><span>BEST STREAK</span><strong id="bestStat">0</strong></div><div><span>ROUND</span><strong id="summaryStat">Mixed · Mixed</strong></div></div><div class="result-actions"><button class="primary-button" id="againBtn">Play again <span>↗</span></button><button class="secondary-button" id="modeAgainBtn">Change mode <span>→</span></button></div></section>
+
+  </main><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="game.js"></script>
+</body></html>

@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efede5">
+  <meta name="description" content="A mysterious delivery. A speaking challenge. Open a letter and find your voice with MAIL CALL.">
+  <title>MAIL CALL — A little mystery. Your voice.</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23ac382d'/%3E%3Cpath d='M6 10h20v14H6zM6 10l10 8 10-8' fill='none' stroke='%23fff8e9' stroke-width='2'/%3E%3C/svg%3E">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap');
+:root{--desk:#efede5;--paper:#fbf7e9;--ink:#282b25;--muted:#65675e;--red:#a5352b;--line:#d3d0c5;--mono:'DM Mono',monospace;--sans:'DM Sans',Arial,sans-serif;--serif:'Libre Caslon Display',Georgia,serif;color:var(--ink);background:var(--desk);font-family:var(--sans);font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px;min-height:100svh;display:flex;flex-direction:column}button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:5px}button:disabled{cursor:not-allowed;opacity:.45}[hidden]{display:none!important}.masthead{display:flex;align-items:center;justify-content:space-between;margin:0 5%;padding:30px 0 22px;border-bottom:1px solid var(--line)}.wordmark{font-size:25px;letter-spacing:-1.4px;font-weight:700}.wordmark-dot{color:var(--red)}.brand-mark{display:inline-block;color:var(--red);font-size:34px;margin-right:10px;vertical-align:-2px}.text-button{border:0;background:none;padding:10px 0;color:var(--muted);text-underline-offset:5px;font-size:14px}.text-button:hover{text-decoration:underline;color:var(--ink)}.game{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:36px 24px 40px;min-height:620px}.arrival-heading{text-align:center;margin-bottom:44px}.eyebrow,.tiny-print,.category,.page-footer,.envelope-bottom{font-family:var(--mono);font-size:12px;letter-spacing:1.4px}.eyebrow{color:var(--muted);margin:0 0 16px}h1{font-family:var(--serif);font-size:clamp(48px,6vw,76px);font-weight:400;line-height:1;margin:0;letter-spacing:-2px}.delivery-stage{width:min(100%,610px);perspective:1200px}.envelope{position:relative;display:block;width:100%;aspect-ratio:1.82;background:#e7dfc6;border:1px solid #d6ccb0;border-radius:2px;box-shadow:0 24px 28px -20px #30260f55,0 4px 7px #30260f18;transform:rotate(-3deg);transition:transform .25s,box-shadow .25s;text-align:left;isolation:isolate;touch-action:manipulation}.envelope:hover{transform:rotate(-1.5deg) translateY(-5px);box-shadow:0 30px 30px -20px #30260f66,0 7px 10px #30260f15}.envelope-back{position:absolute;inset:0;background:#e9e1ca}.envelope-folds{position:absolute;inset:0;background:linear-gradient(31deg,transparent 49.7%,#cec4a744 50%,transparent 50.3%),linear-gradient(-31deg,transparent 49.7%,#cec4a744 50%,transparent 50.3%);opacity:.7}.envelope:after,.letter:after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.15;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%2381775c' filter='url(%23n)' opacity='.32' d='M0 0h180v180H0z'/%3E%3C/svg%3E")}.envelope-address{position:absolute;left:8%;top:53%;display:flex;gap:12px;flex-direction:column;font-family:var(--serif);font-size:32px;line-height:1.05}.tiny-print{font-size:11px;letter-spacing:1.1px}.postage{position:absolute;right:6%;top:10%;width:78px;height:90px;border:2px dashed #938773;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;color:var(--red);transform:rotate(6deg);font-family:var(--mono);font-size:8px;background:#f6f0de}.postage strong{font-family:var(--serif);font-size:39px;line-height:1}.postmark{position:absolute;right:11%;top:49%;border:2px solid #686f5c99;border-radius:50%;width:97px;height:97px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--mono);font-size:10px;line-height:1.7;color:#5e6659;transform:rotate(-13deg)}.envelope-flap{position:absolute;inset:-1px -1px auto;height:56%;background:#eee6d0;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;filter:drop-shadow(0 2px 1px #30260f40);backface-visibility:visible;z-index:2}.seal{position:absolute;top:40%;left:calc(50% - 40px);width:80px;height:80px;display:grid;place-items:center;background:var(--red);color:#fff5df;border-radius:50%;border:1px solid #912f27;box-shadow:0 3px 5px #3f160b33;z-index:3;text-align:center;font-family:var(--mono);font-size:11px;line-height:1.5;letter-spacing:1px;transform:rotate(3deg)}.seal:after{content:'';position:absolute;inset:6px;border:1px dashed #f9e9cc70;border-radius:50%}.envelope-bottom{position:absolute;bottom:7%;left:8%;right:6%;display:flex;justify-content:space-between;font-size:9px;letter-spacing:1px;color:#5d5d50}.delivery-caption{font-size:14px;color:var(--muted);text-align:center;margin:40px 0 0}.page-footer{margin:0 5%;padding:22px 0;display:flex;justify-content:space-between;border-top:1px solid var(--line);font-size:10px;letter-spacing:1.4px;color:var(--muted)}.letter{width:min(100%,960px);position:relative;background:var(--paper);padding:35px 44px 28px;box-shadow:0 15px 28px -20px #30260f44,0 1px 3px #30260f15;border:1px solid #e4decd}.letter-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid #ded8c6}.category{color:var(--red);font-size:14px;letter-spacing:1.8px}.letter-top .tiny-print{color:var(--muted)}.letter h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.5vw,56px);line-height:1.16;letter-spacing:-.8px;margin:40px 0 44px;min-height:140px;outline:none;overflow-wrap:anywhere}.letter-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}.timer-block{display:flex;align-items:center;gap:18px}.timer{font-family:var(--mono);font-size:40px;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-2px}.timer-block .tiny-print{color:var(--muted);max-width:100px;line-height:1.6}.primary-button{background:var(--ink);border:1px solid var(--ink);color:var(--paper);padding:15px 25px;font-size:16px;font-weight:500}.primary-button:hover{background:#43483e}.round-actions{display:flex;align-items:center;gap:24px}.time-track{height:3px;background:#e2ddce;margin:28px -44px -28px;overflow:hidden}.time-track div{height:100%;background:var(--ink);width:100%;transition:width .15s linear}.time-low .timer{color:var(--red)}.time-low .time-track div{background:var(--red)}.outside-actions{width:min(100%,960px);display:flex;justify-content:flex-end;margin-top:14px;gap:25px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.game[data-state='opening'] .envelope{pointer-events:none;animation:envelope-away .8s ease forwards}.game[data-state='opening'] .seal{animation:seal-break .24s ease forwards}.game[data-state='opening'] .envelope-flap{animation:flap-open .45s .12s ease-in-out forwards}.game[data-state='opening'] .delivery-caption{opacity:0}.letter.entering{animation:letter-in .45s ease-out both}.game:not([data-state='waiting']):not([data-state='opening']) .arrival-heading{display:none}.noscript{padding:20px;text-align:center}.completion-message{font-family:var(--serif);font-size:32px;margin:0 0 24px;text-align:center}.completion-note{text-align:center;color:var(--muted)}
+@keyframes seal-break{to{transform:translateY(12px) rotate(17deg);opacity:0}}@keyframes flap-open{to{transform:rotateX(175deg)}}@keyframes envelope-away{0%,55%{transform:rotate(0)}100%{transform:translateY(70px) scale(.97);opacity:0}}@keyframes letter-in{from{opacity:0;transform:translateY(25px) rotate(-1deg)}to{opacity:1;transform:none}}
+@media(min-height:900px){.game{padding-bottom:80px}.arrival-heading{margin-bottom:65px}}@media(max-width:640px){.masthead{padding:19px 0 15px}.wordmark{font-size:21px}.brand-mark{font-size:27px}.game{min-height:560px;padding:35px 23px 40px}.arrival-heading{margin-bottom:50px}.eyebrow{font-size:10px;letter-spacing:1px}h1{font-size:55px}.envelope-address{font-size:23px;gap:8px}.envelope-address .tiny-print{font-size:8px}.postage{width:49px;height:59px;font-size:5px}.postage strong{font-size:26px}.postmark{width:65px;height:65px;font-size:7px;right:8%}.seal{width:61px;height:61px;left:calc(50% - 30px);font-size:8px}.envelope-bottom{font-size:6px;letter-spacing:.7px}.letter{padding:24px}.letter h2{font-size:38px;min-height:180px;margin:30px 0}.letter-top .tiny-print{display:none}.letter-bottom{align-items:flex-start;flex-direction:column;gap:28px}.round-actions{width:100%;justify-content:space-between;gap:15px}.round-actions .primary-button{flex:1}.timer{font-size:36px}.timer-block .tiny-print{max-width:none}.time-track{margin:24px -24px -24px}.page-footer{font-size:8px;letter-spacing:1px}.edition{display:none}.delivery-caption{font-size:12px;margin-top:37px}.outside-actions{justify-content:space-between}}
+.session-end{text-align:center}.session-end .eyebrow{margin-bottom:24px}.session-end h1{font-size:clamp(46px,6vw,74px)}.session-end .completion-note{margin:24px 0 35px}dialog{padding:32px 38px;border:1px solid #d4cdbc;background:var(--paper);color:var(--ink);width:min(740px,calc(100% - 28px));max-height:90svh;overflow:auto;box-shadow:0 25px 80px #211a1338}dialog::backdrop{background:#2429217a;backdrop-filter:blur(3px)}.settings-head{display:flex;justify-content:space-between;align-items:center;gap:15px}.settings-head h2{font-family:var(--serif);font-size:42px;font-weight:400;margin:0;outline:none}.close-button{border:0;background:none;font-size:32px;padding:0 5px;line-height:1}.settings-intro{font-size:14px;line-height:1.6;color:var(--muted);margin-bottom:26px}.timing-setting{display:flex;align-items:center;gap:12px;margin:0 0 28px}.timing-setting label{margin-right:auto}.timing-setting input{width:90px}input[type=number],input[type=text],input:not([type]),select,textarea{background:#fffdf6;border:1px solid #c9c2b0;border-radius:0;color:var(--ink);padding:10px 12px;font-size:16px}input[type=checkbox]{accent-color:var(--red);width:17px;height:17px;margin:0;flex-shrink:0}.category-options{border:0;border-top:1px solid var(--line);padding:18px 0 20px;margin:0;display:flex;flex-wrap:wrap;gap:10px 20px}.category-options legend{font-weight:600;padding:0 12px 0 0;font-size:15px}.category-options label{display:flex;gap:8px;align-items:center;font-size:13px;min-height:32px;cursor:pointer}.library-heading{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px;margin-top:6px;gap:10px}.library-heading h3{font-size:16px;font-weight:600}.library-heading button{color:var(--red)}#category-select{width:100%;margin:6px 0 15px}.category-edit{display:flex;align-items:center;gap:16px;margin-bottom:16px}.category-edit input{min-width:0;flex:1}.category-edit button{font-size:12px;color:var(--red);flex-shrink:0}.prompt-list{display:flex;flex-direction:column;gap:14px}.prompt-row{border-bottom:1px solid var(--line);padding-bottom:12px}.prompt-row textarea{width:100%;resize:vertical;min-height:95px;line-height:1.55}.prompt-row-tools{display:flex;justify-content:space-between;gap:12px;align-items:center}.prompt-row-tools select{border:0;background:none;font-size:11px;color:var(--muted);padding:6px 0;max-width:70%}.prompt-row-tools button{font-size:12px}.settings-foot{margin-top:16px;border-top:1px solid var(--line);padding-top:18px}.settings-foot p{font-size:12px;line-height:1.5;color:var(--muted)}.settings-controls{display:flex;justify-content:flex-end;gap:25px;margin-top:18px}.settings-error{color:var(--red);font-size:14px;line-height:1.5}.empty-prompts{font-size:14px;color:var(--muted);line-height:1.5}#add-prompt{color:var(--red);margin-top:8px}.game[data-state='complete'] .timer-block .tiny-print{color:var(--red);font-weight:500;max-width:140px}.game[data-state='complete'] .time-track{opacity:.4}
+@media(max-width:640px){dialog{padding:23px}.settings-head h2{font-size:35px}.timing-setting{font-size:14px}.category-edit{gap:10px}.category-edit button{font-size:11px}.game{min-height:min(560px,calc(100svh - 140px))}.category{overflow-wrap:anywhere}.letter h2{font-size:clamp(30px,7.5vw,38px)}}
+@media(max-width:640px){.envelope-address{font-size:clamp(14px,4vw,22px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* Preserve the original icon's inline metrics so the header text does not move.
+   Clip the supplied artwork just outside its outer circular ring. */
+
+
+
+</style>
+  
+  
+</head>
+<body>
+  <header class="masthead"><div class="wordmark"><span class="brand-mark" aria-hidden="true">✳</span> MAIL CALL<span class="wordmark-dot">.</span></div><button class="text-button setup-button" id="setup-button">Teacher setup</button></header>
+  <main id="game" class="game" data-state="waiting">
+    <div class="arrival-heading"><p class="eyebrow">A SPEAKING GAME, SEALED & DELIVERED</p><h1>You’ve got mail.</h1></div>
+    <div class="delivery-stage" id="delivery-stage">
+      <button class="envelope" id="envelope" aria-label="Break the seal and open your speaking challenge">
+        <span class="envelope-back"></span><span class="envelope-folds"></span>
+        <span class="envelope-address"><span class="tiny-print">DELIVER TO</span><span>The next voice<br>in the room.</span></span>
+        <span class="postage"><span>MAIL CALL</span><strong>MC</strong><span>FIRST CLASS</span></span>
+        <span class="postmark" aria-hidden="true">SIGNED, SEALED<br>& YOURS.</span>
+        <span class="envelope-flap"></span><span class="seal"><span>BREAK<br>THE SEAL</span></span>
+        <span class="envelope-bottom"><span>HANDLE WITH CURIOSITY</span><span>NO. <span id="delivery-number">001</span></span></span>
+      </button>
+      <p class="delivery-caption" id="delivery-caption">One letter. One minute. Your perspective.</p>
+    </div>
+    <section class="letter" id="letter" hidden aria-label="Speaking challenge"><div class="letter-top"><span id="category" class="category">IMAGINE</span><span class="tiny-print">OPEN TO POSSIBILITY</span></div><h2 id="prompt" tabindex="-1">You can add one new room to your university. What is it, and why does it belong there?</h2><div class="letter-bottom"><div class="timer-block"><span class="timer" id="timer" role="timer" aria-label="Time remaining">1:00</span><span id="timer-label" class="tiny-print">YOUR SPEAKING TIME</span></div><div class="round-actions" id="round-actions"></div></div><div class="time-track" aria-hidden="true"><div id="time-fill"></div></div></section>
+    <div class="outside-actions" id="outside-actions" hidden></div>
+  </main>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+  <dialog id="settings" aria-labelledby="settings-title"></dialog>
+  <noscript><p class="noscript">Enable JavaScript to open your delivery and play MAIL CALL.</p></noscript>
+<script>
+window.MAIL_CALL_DEFAULTS = [
+  {name:'CONFESS', prompts:[
+    'What ordinary task do you keep putting off, and what would finally persuade you to do it?',
+    'Which popular food, film, or activity has never won you over? Explain your side.',
+    'What tiny thing improves your day more than it probably should? Tell us why it works.',
+    'Which skill would you like to be effortlessly good at, even if it is not especially useful?',
+    'Tell us about a harmless habit you have when studying, travelling, or getting ready to leave.',
+    'What inexpensive purchase has turned out to be surprisingly useful? Explain why you would recommend it.'
+  ]},
+  {name:'DEFEND', prompts:[
+    'Your campus can add a nap room, a community kitchen, or a rooftop garden. Choose one and make your case.',
+    'You can keep only one app on your phone for a week. Choose it and explain why it deserves the space.',
+    'Your friends want the cheapest possible trip. Argue for one thing that is worth spending a little more on.',
+    'Choose an everyday object that deserves a design award. Convince a sceptical jury that it has earned one.',
+    'Your team has a free afternoon before a deadline. Defend taking a break instead of doing more work.',
+    'Make the case for learning something you may never use. Give an example that would win someone over.'
+  ]},
+  {name:'IMAGINE', prompts:[
+    'You can borrow one ability from an animal for a day. What do you choose, and how does your day change?',
+    'A café opens where customers pay by teaching someone a skill. What would you teach, and what would you order?',
+    'Your future self sends you a postcard with only three words. What do you hope it says, and why?',
+    'Every lift plays a message chosen by its passengers. What message would you leave for the next person?',
+    'You get to rename one ordinary object. What is its new name, and how would you persuade everyone to use it?',
+    'A museum opens an exhibition about life right now. Which three ordinary objects belong in it, and what do they reveal?'
+  ]},
+  {name:'WHAT WOULD YOU DO?', prompts:[
+    'Your group agrees to meet at eight, but one friend always arrives late. How would you handle the next invitation?',
+    'A café gives you the wrong order, but it looks better than yours. What would you do, and why?',
+    'You notice a mistake in your group’s presentation five minutes before it begins. What do you do first?',
+    'Your flatmate wants quiet while you want to invite friends over. How would you find an arrangement that works?',
+    'You find an unlabelled notebook full of brilliant ideas in the library. What would you do with it?',
+    'Two friends recommend completely different plans for the same afternoon. How would you help the group make a choice?'
+  ]},
+  {name:'HOT TAKE', prompts:[
+    'Is being bored occasionally good for you? Take a position and give an example that makes your case.',
+    'Should people be allowed to reply to every message with a voice note? Decide where you would draw the line.',
+    'Are spoilers really capable of ruining a good story? Explain your view without spoiling an actual one.',
+    'Is it better to be excellent at one hobby or reasonably good at many? Pick a side and explain.',
+    'Should cafés have a few tables where laptops are not allowed? Explain who gains and who loses.',
+    'Does taking photos help us enjoy an experience or pull us out of it? Give an example to support your view.'
+  ]},
+  {name:'STORYTIME', prompts:[
+    'Tell a story beginning, “I was absolutely sure this was the right room.” Include a stranger and an unexpected favour.',
+    'Tell a story about a borrowed umbrella that travels through three different hands before finding its way home.',
+    'Your character receives a delivery addressed to “the person who needs this most.” What happens when they open it?',
+    'Tell a story in which a small mistake improves someone’s day. Include a bus stop and something bright yellow.',
+    'Tell a story ending, “Next time, we should probably make a plan.” Include an unlikely teammate.',
+    'A character finds a receipt for something they have never bought. Tell a story with a surprising but believable explanation.'
+  ]}
+];
+
+'use strict';
+(() => {
+  const $ = (selector) => document.querySelector(selector);
+  const el = (tag, className, text) => {const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node;};
+  const uid = () => crypto.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+  const clone = (value) => JSON.parse(JSON.stringify(value));
+  const storageKey = 'garage-studio-demo-mail-call-v1';
+  const defaults = () => ({duration:60,categories:window.MAIL_CALL_DEFAULTS.map((c,i)=>({id:`category-${i}`,name:c.name,enabled:true,prompts:c.prompts.map((text,j)=>({id:`prompt-${i}-${j}`,text}))}))});
+  const validConfig = (c) => c && Number.isInteger(c.duration) && c.duration>=5 && c.duration<=600 && Array.isArray(c.categories) && c.categories.length>0 && c.categories.every(x=>typeof x.id==='string' && typeof x.name==='string' && x.name.trim() && typeof x.enabled==='boolean' && Array.isArray(x.prompts) && x.prompts.every(p=>typeof p.id==='string' && typeof p.text==='string' && p.text.trim() && p.text.length<=320)) && c.categories.some(x=>x.enabled && x.prompts.length);
+  let config=defaults();
+  try {const saved=JSON.parse(localStorage.getItem(storageKey));if(validConfig(saved))config=saved;}catch{/* Storage is optional. */}
+  let state='waiting', current=null, round=1, remaining=config.duration*1000, deadline=0, ticker=null, opening=null, seen=new Set(), draft=null, selectedCategory=null, lowAnnounced=false;
+  const game=$('#game'), letter=$('#letter'), dialog=$('#settings');
+  const announce = (text) => {$('#announcer').textContent=text;};
+  const setState = (next) => {state=next;game.dataset.state=next;};
+  const clearClock = () => {clearInterval(ticker);ticker=null;};
+  const formatTime = (ms) => {const seconds=Math.max(0,Math.ceil(ms/1000));return `${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;};
+  const button = (text, action, primary=false) => {const b=el('button',primary?'primary-button':'text-button',text);b.type='button';b.addEventListener('click',action);return b;};
+  const promptCount = () => config.categories.filter(c=>c.enabled).reduce((sum,c)=>sum+c.prompts.length,0);
+  function drawPrompt() {
+    const pool=config.categories.filter(c=>c.enabled).flatMap(c=>c.prompts.map(p=>({...p,category:c.name})));
+    let available=pool.filter(p=>!seen.has(p.id));
+    if(!available.length){seen.clear();available=pool.filter(p=>p.id!==current?.id);if(!available.length)available=pool;}
+    const choice=available[Math.floor(Math.random()*available.length)];
+    seen.add(choice.id);return choice;
+  }
+  function renderClock() {
+    $('#timer').textContent=formatTime(remaining);
+    $('#timer').setAttribute('aria-label',`${Math.ceil(remaining/1000)} seconds remaining`);
+    $('#time-fill').style.width=`${Math.max(0,remaining/(config.duration*1000)*100)}%`;
+    game.classList.toggle('time-low',remaining<=10000 && ['speaking','paused','complete'].includes(state));
+  }
+  function renderActions() {
+    const actions=$('#round-actions'),outside=$('#outside-actions');actions.replaceChildren();outside.replaceChildren();outside.hidden=false;
+    if(state==='revealed') actions.append(button('Start speaking',startClock,true));
+    if(state==='speaking')actions.append(button('Pause',pauseClock),button('Finish',()=>finish(false),true));
+    if(state==='paused')actions.append(button('Resume',startClock),button('Finish',()=>finish(false),true));
+    if(state==='complete') {actions.append(button('Next delivery',()=>nextDelivery(false),true));outside.append(button('End session',endSession));}
+    else outside.append(promptCount()>1?button('Different prompt',skipPrompt):button('End session',endSession));
+    $('#timer-label').textContent=state==='complete'?'DELIVERED. WELL SAID.':state==='paused'?'PAUSED':state==='speaking'?'TIME REMAINING':'YOUR SPEAKING TIME';
+  }
+  function reveal() {
+    if(state!=='opening')return;
+    clearTimeout(opening);opening=null;setState('revealed');
+    $('#delivery-stage').hidden=true;letter.hidden=false;letter.classList.add('entering');
+    $('#category').textContent=current.category;$('#prompt').textContent=current.text;
+    renderClock();renderActions();$('#prompt').focus({preventScroll:true});
+  }
+  function openDelivery() {
+    if(state!=='waiting' || dialog.open)return;
+    current=drawPrompt();setState('opening');$('#envelope').setAttribute('aria-disabled','true');
+    // Independent of animation events: a broken animation cannot strand the round.
+    opening=setTimeout(reveal,matchMedia('(prefers-reduced-motion: reduce)').matches?0:760);
+  }
+  function startClock() {
+    if(!['revealed','paused'].includes(state) || dialog.open)return;
+    deadline=performance.now()+remaining;setState('speaking');renderActions();
+    const tick=()=>{remaining=Math.max(0,deadline-performance.now());renderClock();if(remaining<=10000&&!lowAnnounced){lowAnnounced=true;announce('Ten seconds or less remaining.');}if(remaining<=0)finish(true);};
+    clearClock();ticker=setInterval(tick,100);tick();$('#round-actions button').focus({preventScroll:true});
+  }
+  function pauseClock() {
+    if(state!=='speaking')return;
+    remaining=Math.max(0,deadline-performance.now());clearClock();
+    if(remaining<=0){finish(true);return;}
+    setState('paused');renderClock();renderActions();announce('Timer paused.');$('#round-actions button').focus({preventScroll:true});
+  }
+  function finish(expired) {
+    if(!['speaking','paused'].includes(state))return;
+    if(state==='speaking')remaining=Math.max(0,deadline-performance.now());
+    clearClock();if(expired)remaining=0;setState('complete');renderClock();renderActions();
+    announce(expired?'Time is up. Well said. Your next delivery is ready.':'Round finished. Well said.');$('#round-actions button').focus({preventScroll:true});
+  }
+  function nextDelivery(restart=false,focus=true) {
+    clearClock();clearTimeout(opening);opening=null;
+    if(restart){round=1;seen.clear();current=null;}else round++;
+    remaining=config.duration*1000;lowAnnounced=false;setState('waiting');
+    $('#session-end')?.remove();letter.hidden=true;letter.classList.remove('entering');$('#outside-actions').hidden=true;
+    $('#delivery-stage').hidden=false;$('#envelope').removeAttribute('aria-disabled');$('#delivery-number').textContent=String(round).padStart(3,'0');
+    $('#delivery-caption').textContent=`One letter. ${config.duration===60?'One minute':`${config.duration} seconds`}. Your perspective.`;
+    game.classList.remove('time-low');if(focus)$('#envelope').focus({preventScroll:true});
+  }
+  function skipPrompt() {
+    if(!['revealed','speaking','paused'].includes(state))return;
+    clearClock();current=drawPrompt();remaining=config.duration*1000;lowAnnounced=false;setState('revealed');
+    $('#category').textContent=current.category;$('#prompt').textContent=current.text;renderClock();renderActions();$('#prompt').focus({preventScroll:true});
+  }
+  function endSession() {
+    clearClock();setState('ended');letter.hidden=true;$('#outside-actions').hidden=true;
+    const end=el('section','session-end');end.id='session-end';const title=el('h1',null,'Consider it delivered.');title.tabIndex=-1;
+    end.append(el('p','eyebrow','UNTIL NEXT TIME'),title,el('p','completion-note','Thanks for lending your voice.'),button('New session',()=>nextDelivery(true),true));
+    game.append(end);title.focus({preventScroll:true});
+  }
+  $('#envelope').addEventListener('click',openDelivery);
+  document.addEventListener('keydown',event=>{
+    if(dialog.open || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.target.closest('button,input,textarea,select'))return;
+    if(event.code==='Enter' || event.code==='Space'){
+      event.preventDefault();if(state==='waiting')openDelivery();else if(state==='opening')reveal();else if(['revealed','paused'].includes(state))startClock();else if(state==='speaking')pauseClock();else if(state==='complete')nextDelivery(false);else if(state==='ended')nextDelivery(true);
+    }
+  });
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='speaking')pauseClock();});
+  function showSettings() {
+    if(state==='opening')reveal();if(state==='speaking')pauseClock();
+    draft=clone(config);selectedCategory=draft.categories[0]?.id;renderSettings();dialog.showModal();$('#settings-title').focus();
+  }
+  function closeSettings() {dialog.close();draft=null;$('#setup-button').focus();}
+  function renderSettings() {
+    dialog.replaceChildren();
+    const head=el('div','settings-head');const title=el('h2',null,'Make it your own.');title.id='settings-title';title.tabIndex=-1;
+    const close=button('×',closeSettings);close.className='close-button';close.setAttribute('aria-label','Cancel and close teacher setup');head.append(title,close);dialog.append(head);
+    dialog.append(el('p','settings-intro','Choose the time and the conversations. Personal questions are always optional.'));
+    const form=el('form');form.id='settings-form';form.addEventListener('submit',saveSettings);
+    const timing=el('div','timing-setting');const label=el('label',null,'Speaking time');label.htmlFor='duration';const input=el('input');input.type='number';input.id='duration';input.min='5';input.max='600';input.step='1';input.required=true;input.value=draft.duration;input.addEventListener('input',()=>draft.duration=Number(input.value));
+    timing.append(label,input,el('span',null,'seconds'));form.append(timing);
+    const fieldset=el('fieldset','category-options');fieldset.append(el('legend',null,'Include in this session'));
+    draft.categories.forEach(c=>{const lab=el('label');const check=el('input');check.type='checkbox';check.checked=c.enabled;check.addEventListener('change',()=>c.enabled=check.checked);lab.append(check,document.createTextNode(c.name));fieldset.append(lab);});form.append(fieldset);
+    const library=el('div','library-heading');library.append(el('h3',null,'Your prompt library'));
+    library.append(button('Add category',()=>{const c={id:uid(),name:'New category',enabled:true,prompts:[]};draft.categories.push(c);selectedCategory=c.id;renderSettings();$('#category-name').focus();$('#category-name').select();}));form.append(library);
+    const categorySelect=el('select');categorySelect.id='category-select';categorySelect.setAttribute('aria-label','Category to edit');draft.categories.forEach(c=>{const option=el('option',null,c.name);option.value=c.id;categorySelect.append(option);});categorySelect.value=selectedCategory;categorySelect.addEventListener('change',()=>{selectedCategory=categorySelect.value;renderEditor();});form.append(categorySelect);
+    const editor=el('div');editor.id='prompt-editor';form.append(editor);
+    const error=el('p','settings-error');error.id='settings-error';error.setAttribute('role','alert');form.append(error);
+    const foot=el('div','settings-foot');foot.append(el('p',null,'Saved on this browser. Restarting begins a fresh delivery.'));
+    const controls=el('div','settings-controls');controls.append(button('Cancel',closeSettings));const save=el('button','primary-button','Save & restart');save.type='submit';controls.append(save);foot.append(controls);form.append(foot);dialog.append(form);renderEditor();
+  }
+  function renderEditor() {
+    const editor=$('#prompt-editor');editor.replaceChildren();const c=draft.categories.find(x=>x.id===selectedCategory);if(!c)return;
+    const rename=el('div','category-edit');const label=el('label','sr-only','Category name');label.htmlFor='category-name';const name=el('input');name.id='category-name';name.value=c.name;name.maxLength=32;name.required=true;name.setAttribute('aria-label','Category name');name.addEventListener('input',()=>{c.name=name.value;const option=[...$('#category-select').options].find(o=>o.value===c.id);option.textContent=c.name||'Unnamed category';const labels=[...document.querySelectorAll('.category-options label')];const index=draft.categories.findIndex(x=>x.id===c.id);labels[index].lastChild.textContent=c.name||'Unnamed category';});
+    rename.append(label,name,button('Remove category',()=>{draft.categories=draft.categories.filter(x=>x.id!==c.id);selectedCategory=draft.categories[0]?.id;renderSettings();$('#category-select').focus();}));editor.append(rename);
+    const list=el('div','prompt-list');
+    c.prompts.forEach((p,i)=>{
+      const row=el('div','prompt-row');const area=el('textarea');area.value=p.text;area.rows=3;area.maxLength=320;area.required=true;area.setAttribute('aria-label',`Prompt ${i+1}`);area.addEventListener('input',()=>p.text=area.value);
+      const controls=el('div','prompt-row-tools');const move=el('select');move.setAttribute('aria-label',`Move prompt ${i+1} to category`);draft.categories.forEach(dest=>{const option=el('option',null,dest.name);option.value=dest.id;move.append(option);});move.value=c.id;move.addEventListener('change',()=>{const destination=draft.categories.find(x=>x.id===move.value);destination.prompts.push(p);c.prompts=c.prompts.filter(x=>x.id!==p.id);renderEditor();$('#category-select').focus();$('#settings-error').textContent=`Prompt moved to ${destination.name}.`;});
+      const remove=button('Remove',()=>{c.prompts=c.prompts.filter(x=>x.id!==p.id);renderEditor();$('#add-prompt').focus();});remove.setAttribute('aria-label',`Remove prompt ${i+1}`);controls.append(move,remove);row.append(area,controls);list.append(row);
+    });editor.append(list);
+    if(!c.prompts.length)editor.append(el('p','empty-prompts','No prompts here yet. Add one to put this category in play.'));
+    const add=button('+ Add prompt',()=>{c.prompts.push({id:uid(),text:''});renderEditor();$('#prompt-editor .prompt-row:last-child textarea').focus();});add.id='add-prompt';editor.append(add);
+  }
+  function saveSettings(event) {
+    event.preventDefault();const cleaned=clone(draft);
+    cleaned.categories.forEach(c=>{c.name=c.name.trim();c.prompts=c.prompts.map(p=>({...p,text:p.text.trim()}));});
+    const unfinished=cleaned.categories.find(c=>!c.name || c.prompts.some(p=>!p.text));
+    if(unfinished){selectedCategory=unfinished.id;$('#category-select').value=selectedCategory;renderEditor();$('#settings-error').textContent=`Finish or remove the empty prompt in ${unfinished.name||'the unnamed category'}, and give the category a name.`;const index=unfinished.prompts.findIndex(p=>!p.text);if(!unfinished.name)$('#category-name').focus();else document.querySelectorAll('#prompt-editor textarea')[index]?.focus();return;}
+    if(!validConfig(cleaned)){$('#settings-error').textContent='Use 5–600 seconds, name every category, and enable at least one category with a nonempty prompt.';return;}
+    const names=cleaned.categories.map(c=>c.name.toLowerCase());if(new Set(names).size!==names.length){$('#settings-error').textContent='Give each category a different name.';return;}
+    config=cleaned;let saved=true;try{localStorage.setItem(storageKey,JSON.stringify(config));}catch{saved=false;}
+    closeSettings();nextDelivery(true);announce(saved?'Teacher setup saved. A fresh delivery is ready.':'Setup applied for this session. Browser storage is unavailable, so changes will not survive a reload.');
+  }
+  $('#setup-button').addEventListener('click',showSettings);
+  dialog.addEventListener('cancel',event=>{event.preventDefault();closeSettings();});
+  nextDelivery(true,false);
+  const context=document.modelContext;
+  if(context?.registerTool){
+    const lifecycle=new AbortController();
+    const snapshot=()=>({state,prompt:current?.text||null,category:current?.category||null,secondsRemaining:Math.ceil(remaining/1000)});
+    const register=tool=>{try{Promise.resolve(context.registerTool(tool,{signal:lifecycle.signal})).catch(()=>{});}catch{/* Optional API. */}};
+    register({name:'read_mail_call_round',description:'Read the current MAIL CALL round and timer.',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:true},execute:snapshot});
+    register({name:'control_mail_call_round',description:'Open, start, pause, resume, finish, skip, or advance the classroom speaking round.',inputSchema:{type:'object',properties:{action:{type:'string',enum:['open','start','pause','resume','finish','skip','next','end']}},required:['action'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:true},execute:async input=>{
+      const allowed={open:['waiting'],start:['revealed'],pause:['speaking'],resume:['paused'],finish:['speaking','paused'],skip:['revealed','speaking','paused'],next:['complete'],end:['complete']};
+      if(!input || !allowed[input.action]?.includes(state) || dialog.open || (input.action==='skip'&&promptCount()<2))throw new Error('This action is not available in the current round.');
+      const actions={open:openDelivery,start:startClock,pause:pauseClock,resume:startClock,finish:()=>finish(false),skip:skipPrompt,next:()=>nextDelivery(false),end:endSession};
+      actions[input.action]();if(input.action==='open')await new Promise(resolve=>setTimeout(resolve,800));return snapshot();
+    }});
+    window.addEventListener('pagehide',()=>lifecycle.abort(),{once:true});
+  }
+})();
+
+</script>
+</body>
+</html>
+

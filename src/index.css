@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+:root {
+  --gs-canvas: #F1F1EE;
+  --gs-surface: #EAEAE5;
+  --gs-ink: #1C1C1B;
+  --gs-ink-muted: #666661;
+  --gs-cobalt: #3B5F9E;
+  --gs-cobalt-deep: #3D5A80;
+  --gs-gold: #F0DA85;
+  --gs-red: #BD3A41;
+  --gs-pink: #E89ABA;
+  --gs-green: #788652;
+}
+
+@layer base {
+  html {
+    background-color: var(--gs-canvas);
+    color: var(--gs-ink);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--gs-canvas);
+    color: var(--gs-ink);
+    overflow-x: clip;
+  }
+
+  [dir="rtl"] body {
+    font-family: "IBM Plex Sans Arabic", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: "Inter", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+
+[dir="rtl"] .font-display {
+  font-family: "IBM Plex Sans Arabic", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+.font-editorial {
+  font-family: "Inter", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -0.02em;
+}
+
+[dir="rtl"] .font-editorial {
+  font-family: "IBM Plex Sans Arabic", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+.font-body {
+  font-family: "Inter", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+}
+
+[dir="rtl"] .font-body {
+  font-family: "IBM Plex Sans Arabic", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+
+.font-button {
+  font-family: "Inter", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+[dir="rtl"] .font-button {
+  font-family: "IBM Plex Sans Arabic", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Scoped restrained Neo-Grotesk editorial font exclusively for the Editorial Intro page */
+.font-editorial-intro {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+}
+
+[dir="rtl"] .font-editorial-intro {
+  font-family: "IBM Plex Sans Arabic", "Inter", sans-serif;
+  font-weight: 400;
+}
+
+/* Subtle fine-art paper texture */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+}
+
+/* Crisp architectural square checkerboard texture in Espresso & Cappuccino */
+.bg-checkerboard {
+  background-color: #F6F3E8;
+  background-image: conic-gradient(
+    #4B2B1E 90deg,
+    #F6F3E8 90deg 180deg,
+    #4B2B1E 180deg 270deg,
+    #F6F3E8 270deg
+  );
+  background-size: 32px 32px;
+}
+
+@keyframes slow-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-orbit {
+  animation: slow-orbit 42s linear infinite;
+}
+
+.animate-spin-vinyl {
+  animation: slow-orbit 14s linear infinite;
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(-2deg);
+  }
+}
+
+@keyframes gentle-float-alt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(5deg);
+  }
+  50% {
+    transform: translate3d(0, 9px, 0) rotate(3deg);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 6.5s ease-in-out infinite;
+}
+
+.animate-gentle-float-alt {
+  animation: gentle-float-alt 7.5s ease-in-out infinite;
+}
+
+@keyframes marquee-ltr {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-rtl {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}
+
+.animate-marquee-ltr {
+  animation: marquee-ltr 30s linear infinite;
+}
+
+.animate-marquee-rtl {
+  animation: marquee-rtl 30s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-slow-orbit,
+  .animate-spin-vinyl,
+  .animate-gentle-float,
+  .animate-gentle-float-alt,
+  .animate-marquee-ltr,
+  .animate-marquee-rtl {
+    animation: none !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

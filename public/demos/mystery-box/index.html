@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mystery Box — A game of memory & nerve</title>
+  <meta name="description" content="Open the box. Remember the order. Earn a Skip—or let the conversation begin. A classroom game for 6–12 objects.">
+  <meta name="theme-color" content="#191c19"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/objects.png" as="image">
+</head>
+<body>
+  <div class="app">
+    <header class="masthead">
+      <div class="wordmark" aria-label="Mystery Box">MYSTERY <span class="brand-box" aria-hidden="true">×</span> BOX</div>
+      <div class="session"><span id="round-label">ROUND 01</span><span class="token-balance" id="token-balance" title="A Skip lets you pass on one speaking question"><span class="mini-token" aria-hidden="true">S</span><span id="token-label">0 Skips</span></span></div>
+    </header>
+    <main id="main">
+      <div class="stage-heading"><p class="eyebrow" id="phase-label">A GAME OF MEMORY & NERVE</p><h1 id="heading" tabindex="-1">What stays with you?</h1><p class="subtitle" id="instruction">Remember the objects. Rebuild the order. Earn your escape.</p></div>
+      <section id="box-view" class="box-view" aria-label="Mystery box">
+        <button class="box-interaction" id="open-box" aria-label="Open the box and start the round">
+          <span class="box-scene" aria-hidden="true"><span class="box-shadow"></span><span class="box-well"></span><span class="box-lid"><span class="lid-outside"><span class="lid-line"></span><span class="lid-mark">M<span>×</span>B</span><span class="lid-caption">A LITTLE FAITH IN YOUR MEMORY.</span></span><span class="lid-inside"></span></span><span class="box-front"><span class="brass-stud left"></span><span class="front-plate">MYSTERY BOX</span><span class="brass-stud right"></span></span></span>
+          <span class="open-label">Open the box <span class="plus" aria-hidden="true">+</span></span>
+        </button>
+        <div id="observation" class="observation" hidden><div id="observed-object"></div><div id="object-caption"></div><div class="object-time" aria-hidden="true"><span id="time-fill"></span></div></div>
+        <div class="memory-seal" id="memory-seal" hidden><span>Hold that thought.</span></div>
+      </section>
+      <section id="rebuild-view" class="rebuild-view" aria-label="Reconstruct the sequence" hidden>
+        <div class="tray-label"><span>YOUR ORDER</span><span id="filled-count"></span></div><div id="slots" class="slots"></div>
+        <div class="correction-bar"><p id="selection-help">Select objects below, in the order you remember.</p><button class="text-button" id="remove-object" hidden>Remove object</button><button class="text-button" id="clear-order">Clear order</button></div>
+        <div id="pool" class="pool" aria-label="Available objects"></div>
+        <div class="submit-row"><button class="primary" id="submit-order" disabled>Trust my memory</button><span id="submit-hint">Place all 6 objects to check.</span></div>
+      </section>
+      <section id="reward-view" class="reward-view" hidden><div class="reward-token" aria-hidden="true"><span>ONE QUESTION</span><strong>SKIP</strong><span>ON YOUR TERMS</span></div><p class="reward-copy">One Skip earned.<br><span>Use it on your question, or save it for later.</span></p><button class="primary" id="reveal-question">Reveal your question</button></section>
+      <section id="speaking-view" class="speaking-view" hidden><span class="question-index" id="question-topic"></span><h2 id="question-text" tabindex="-1"></h2><p id="question-followup"></p><div class="speaking-actions"><button class="primary" id="skip-question">Use 1 Skip</button><button id="answered" class="text-button">I've answered · Next round</button></div><p class="speaking-note" id="speaking-note"></p></section>
+      <section id="skipped-view" class="skipped-view" hidden><div class="spent-token" aria-hidden="true">S</div><p>You earned that escape.</p><button class="primary" id="next-round">Next round</button></section>
+    </main>
+    <footer class="footer"><button class="utility" id="rules-button">The rules</button><div class="difficulty" id="difficulty"><span>OBJECTS</span><div role="group" aria-label="Number of objects"><button data-difficulty="6" aria-pressed="true">6</button><button data-difficulty="8" aria-pressed="false">8</button><button data-difficulty="10" aria-pressed="false">10</button><button data-difficulty="12" aria-pressed="false">12</button></div></div><div class="footer-status" id="footer-status" hidden>Take your time. There is no timer.</div><div class="utilities"><button class="utility" id="restart-round" hidden>Restart round</button><button class="utility fullscreen" id="fullscreen" aria-label="Enter fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button></div></footer>
+  </div>
+  <dialog id="rules"><button class="dialog-close" id="close-rules" aria-label="Close rules">×</button><p class="eyebrow">THE RULES</p><h2>A little memory.<br>A little nerve.</h2><ol><li><strong>Observe.</strong> Watch each object and remember its position.</li><li><strong>Rebuild.</strong> Select the objects in order. Select two positions to swap them, or remove an object.</li><li><strong>Find out.</strong> A perfect order earns one Skip. Otherwise, a speaking question awaits.</li></ol><p>At the question, use a Skip or answer aloud. Give a reason, a story, or an example. Saved Skips belong to this classroom session and reset when you reload.</p><p class="rules-timing">Every object gets 2.6 seconds. Rebuilding is untimed. Choose 6, 8, 10, or 12 objects before opening the box.</p><button id="got-it" class="primary">Got it</button></dialog>
+  <dialog id="restart-dialog"><p class="eyebrow">START FRESH</p><h2>Restart this round?</h2><p>The box will contain a new sequence. Your saved Skips stay with you.</p><div class="dialog-actions"><button class="primary" id="confirm-restart">Restart round</button><button class="text-button" id="cancel-restart">Keep playing</button></div></dialog>
+  <div class="pause-overlay" id="pause-overlay" hidden><p class="eyebrow">ROUND PAUSED</p><h2>Ready to focus?</h2><p>The box waited for you.</p><button class="primary" id="resume-round">Continue observing</button></div>
+  <div id="live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

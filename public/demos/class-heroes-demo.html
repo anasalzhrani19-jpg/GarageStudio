@@ -1,0 +1,1179 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f1">
+<meta name="description" content="نسخة عرض عامة من لعبة مغامرة أبطال الفصل لمادة لغتي الجميلة، بأسماء محايدة لحماية خصوصية الطلاب.">
+<title>مغامرة أبطال الفصل | لغتي</title>
+<style>
+:root{--ink:#243f43;--muted:#617572;--paper:#faf8f1;--green:#305d4e;--lime:#d7f278;--orange:#fb9f5c;--blue:#d5edf7;--pink:#f6d9e3;--line:#e5e8dd;--shadow:0 10px 25px #284b4010;--radius:25px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:18px;line-height:1.6}button,input{font:inherit}button{cursor:pointer;color:inherit;border:0}button:disabled{cursor:default}button,a,input{touch-action:manipulation}button:focus-visible,input:focus-visible{outline:4px solid #1b7fa5;outline-offset:4px}button{transition:transform .18s,box-shadow .18s,background .18s}button:not(:disabled):hover{transform:translateY(-2px)}button:active{transform:translateY(1px)!important}[hidden]{display:none!important}svg{display:block}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.35}button svg{width:22px;height:22px;flex-shrink:0}button{min-height:48px}button .emoji{font-size:23px}::selection{background:var(--lime)}
+.topbar{height:94px;position:sticky;top:0;z-index:20;background:#faf8f1f5;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.top-inner{max-width:1320px;margin:auto;padding:0 36px;height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px}.brand-logo{background:var(--green);color:var(--lime);width:49px;height:49px;display:grid;place-items:center;border-radius:17px;transform:rotate(7deg)}.brand-logo svg{width:31px;height:31px}.brand-title{font-size:21px;font-weight:800}.brand-sub{font-size:12px;color:var(--muted);letter-spacing:.2px}.header-actions{display:flex;align-items:center;gap:9px}.icon-btn{width:48px;display:grid;place-items:center;border:1px solid var(--line);border-radius:15px;background:transparent}.icon-btn[aria-pressed="true"]{background:var(--lime);border-color:var(--green)}.teacher-btn{display:flex;align-items:center;gap:9px;padding:8px 18px;border-radius:15px;background:#fff;border:1px solid var(--line);font-size:15px;font-weight:700}.main{max-width:1280px;margin:auto;padding:38px 32px 24px}.screen{animation:enter .35s ease}.btn{display:inline-flex;gap:10px;align-items:center;justify-content:center;border-radius:17px;font-weight:750;min-height:59px;padding:13px 26px;font-size:19px}.btn.primary{background:var(--green);color:#fff;box-shadow:0 5px 0 #183d34}.btn.lime{background:var(--lime);color:var(--ink);box-shadow:0 5px 0 #b6d357}.btn.secondary{background:#fff;border:1px solid #d9dfd4}.btn.small{min-height:48px;font-size:16px;padding:9px 17px}.btn.danger{background:#fff1ee;border:1px solid #f3c6bb;color:#9c3f2e}.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:99px;font-size:14px;font-weight:650;background:#fff;border:1px solid var(--line)}.eyebrow{color:#527263;font-size:14px;font-weight:700;display:flex;align-items:center;gap:9px}.dot{height:8px;width:8px;border-radius:100%;background:#679e61}.muted{color:var(--muted)}
+.welcome-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:45px;align-items:center;min-height:440px}.welcome-copy{padding:14px 0}.welcome-copy h1{font-size:clamp(44px,4.6vw,64px);font-weight:850;letter-spacing:-1.8px;margin:17px 0 19px;line-height:1.28}.accent{color:#d7763b;position:relative;white-space:nowrap}.accent:after{content:"";display:block;position:absolute;height:7px;background:#ffc48b90;bottom:2px;left:0;right:0;border-radius:100%;transform:rotate(-3deg);z-index:-1}.welcome-desc{max-width:440px;font-size:19px;line-height:1.9;color:var(--muted)}.welcome-actions{display:flex;align-items:center;gap:18px;margin-top:28px;flex-wrap:wrap}.welcome-actions .btn{min-width:235px}.offline-note{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px;margin-top:17px}.offline-note svg{width:16px;height:16px}.saved-note{font-size:14px;margin-top:15px;color:var(--green)}.art-wrap{position:relative;padding:10px 0 15px}.adventure-art{width:100%;border-radius:48px;overflow:hidden;transform:rotate(-2deg);box-shadow:0 12px 0 #e3e8d9;border:7px solid #fff}.art-tag{position:absolute;background:white;border-radius:15px;padding:10px 15px;box-shadow:0 5px 20px #37594b13;display:flex;gap:8px;align-items:center;font-size:14px;font-weight:700;z-index:1}.art-tag.one{right:-15px;top:57px;transform:rotate(5deg)}.art-tag.two{left:-17px;bottom:52px;transform:rotate(-5deg)}.art-tag .badge-circle{background:#fff0bf;width:32px;height:32px;display:grid;place-items:center;border-radius:11px;color:#c27e15}.sparkle{position:absolute;color:#e7aa48;font-size:35px;left:28px;top:-16px}.journey-strip{margin-top:36px;border-top:1px solid var(--line);padding-top:27px;display:grid;grid-template-columns:190px repeat(4,1fr);gap:15px;align-items:center}.journey-intro strong{display:block;font-size:18px}.journey-intro span{font-size:13px;color:var(--muted)}.journey-item{display:flex;gap:12px;align-items:center}.category-icon{width:51px;height:51px;border-radius:17px;display:grid;place-items:center;font-size:25px;flex-shrink:0}.journey-item strong{font-size:16px;display:block}.journey-item span{font-size:12px;color:var(--muted)}.cat-styles{background:#fce4cf}.cat-forms{background:#e5e9fd}.cat-reference{background:#d9eee3}.cat-words{background:#f7dde6}.footer{display:flex;justify-content:center;gap:8px;align-items:center;padding:24px 10px 7px;font-size:12px;color:#78867c}.footer svg{width:15px;height:15px}
+.game-intro{display:flex;gap:30px;align-items:center;justify-content:space-between;padding:27px 32px;background:var(--green);color:white;border-radius:var(--radius);position:relative;overflow:hidden}.game-intro:after{content:"";width:290px;height:290px;border:1px dashed #ffffff25;position:absolute;left:-60px;top:-160px;border-radius:50%;pointer-events:none}.game-intro h1{font-size:32px;margin:5px 0 7px}.game-intro p{font-size:16px;color:#e0ebd7}.game-intro .eyebrow{color:var(--lime)}.game-intro-left{display:flex;align-items:center;gap:18px;flex-shrink:0}.mini-mascot{height:110px;width:90px;transform:rotate(-7deg)}.stats{display:flex;gap:9px;align-items:center;margin:24px 0}.stat{background:white;border:1px solid var(--line);border-radius:15px;padding:7px 15px;display:flex;gap:8px;align-items:center;font-size:14px}.stat b{font-size:20px}.stat .gold{color:#d79525}.section-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:25px 0 17px}.section-heading h2{font-size:23px}.section-heading p{font-size:13px;color:var(--muted);margin-top:3px}.search{border:1px solid #d9dfd4;border-radius:14px;background:white;padding:11px 15px;width:240px;min-height:48px;color:var(--ink)}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.filter{border-radius:99px;padding:7px 16px;background:transparent;border:1px solid #dce1d6;font-size:15px;min-height:43px;display:flex;gap:7px;align-items:center}.filter.active{background:var(--ink);color:#fff;border-color:var(--ink)}.students-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.student-card{display:flex;align-items:center;text-align:right;padding:17px 14px;gap:12px;background:white;border:1px solid #e2e7dc;border-radius:21px;box-shadow:0 4px 0 #e8ebdf66;position:relative;min-height:110px}.student-card:hover{border-color:#8fba8a;box-shadow:0 7px 14px #2d5d4d15}.avatar{width:52px;height:60px;flex-shrink:0;align-self:center}.student-name{font-size:15px;font-weight:750;line-height:1.6;display:block}.student-meta{font-size:12px;color:#7c8a80;margin-top:5px;display:flex;gap:7px;align-items:center}.star-count{color:#9c6810;font-size:14px;font-weight:700;background:#fff4d3;padding:1px 7px;border-radius:8px}.student-card.done{border-color:#bfd1a5}.picked-dot{width:7px;height:7px;background:#739e55;border-radius:100%}.empty{padding:40px;text-align:center;color:var(--muted);grid-column:1/-1}.round-layout{max-width:920px;margin:auto}.round-top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:19px}.hero-chip{display:flex;align-items:center;gap:10px}.hero-chip .avatar{width:44px;height:50px}.hero-chip strong{display:block;font-size:18px}.hero-chip small{font-size:13px;color:var(--muted)}.back-btn{display:flex;gap:7px;align-items:center;background:transparent;font-size:15px;color:var(--muted);padding:8px}.path-steps{display:flex;justify-content:center;align-items:center;margin-bottom:20px;gap:0}.path-stop{display:flex;align-items:center;gap:7px;color:#7e8f81;font-size:12px}.path-stop .stop-icon{width:34px;height:34px;display:grid;place-items:center;background:#e9ede3;border-radius:50%;font-size:16px}.path-stop.active{color:var(--green);font-weight:700}.path-stop.active .stop-icon{background:var(--lime)}.path-line{height:2px;background:#dfe5d6;width:60px;margin:0 10px}.question-card{background:white;border:1px solid var(--line);border-radius:30px;text-align:center;padding:26px 36px 29px;box-shadow:var(--shadow);position:relative}.question-category{display:inline-flex;align-items:center;gap:7px;padding:5px 14px;border-radius:99px;font-size:14px;font-weight:750;margin-bottom:14px}.question-card h1{font-size:30px;max-width:730px;margin:0 auto;line-height:1.6}.visual{font-size:30px;font-weight:650;letter-spacing:0;line-height:1.9;margin:12px auto 14px;min-height:30px;max-width:730px;white-space:pre-wrap;direction:rtl;overflow-wrap:break-word;background:#f3f7eb;color:#315f52;border-radius:16px;padding:10px 16px}.question-card h1:focus,#main h1:focus{outline:none}.options{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}.answer{background:#f8f9f3;border:2px solid #e6eadf;border-radius:19px;min-height:76px;padding:12px 20px;display:flex;gap:14px;align-items:center;text-align:right;font-size:22px;font-weight:700;position:relative}.answer-letter{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;background:#e9ede2;font-size:15px;flex-shrink:0;font-weight:600}.answer:hover:not(:disabled){border-color:#8baf79;background:#f2f7e5}.answer.wrong{background:#fff5ea;border-color:#e4b97e}.answer.correct{background:#eafaCF;border-color:#75a24d}.answer.correct .answer-letter{background:#6b9943;color:#fff}.answer.disabled-other{opacity:.65}.answer-text{flex:1}.result{margin:20px 0 0;border-radius:20px;padding:19px 20px;background:#edf7dc;animation:enter .3s}.result h2{font-size:24px;margin-bottom:5px}.result p{font-size:16px}.feedback{font-size:16px;min-height:29px;margin-top:12px;color:#9d6529;font-weight:650}.round-actions{margin-top:20px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.round-help{text-align:center;font-size:13px;color:var(--muted);margin-top:17px}.practice-note{font-size:13px;color:#7d6e40;background:#fff6da;border-radius:10px;padding:5px 12px;margin:9px auto;display:table}
+.final-intro{text-align:center;position:relative;padding:8px 0 26px}.trophy{font-size:63px;display:inline-block;animation:bob 3s ease-in-out infinite}.final-intro h1{font-size:43px;margin:3px 0 10px}.final-intro p{color:var(--muted)}.final-stats{display:flex;justify-content:center;gap:10px;margin-top:19px}.final-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}.award-card{display:flex;align-items:center;gap:13px;padding:18px;background:white;border:1px solid var(--line);border-radius:22px}.award-info{flex:1}.award-name{font-weight:750;font-size:15px}.award-stars{display:flex;align-items:center;gap:6px;font-size:14px;color:#956316;margin-top:7px}.award-card .avatar{width:48px}.award-zero{color:#7c8b7b;font-size:12px}.overlay{position:fixed;inset:0;background:#1d363c69;z-index:70;display:flex;justify-content:center;align-items:center;padding:25px;backdrop-filter:blur(5px)}.dialog{background:var(--paper);border-radius:30px;max-width:460px;width:100%;padding:32px;text-align:center;box-shadow:0 20px 80px #13332d30;animation:enter .25s}.dialog-illustration{font-size:52px;display:block;margin:0 auto 12px}.dialog h2{font-size:28px;margin-bottom:12px}.dialog p{font-size:17px;line-height:1.9;color:var(--muted)}.dialog-actions{display:flex;justify-content:center;gap:12px;margin-top:25px;flex-wrap:wrap}.drawer-overlay{padding:0;justify-content:flex-start;align-items:stretch;background:#1d363c65}.drawer{width:440px;max-width:100%;background:var(--paper);height:100%;padding:26px 25px;overflow-y:auto;box-shadow:0 0 50px #173c302e;animation:slide .25s}.drawer-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.drawer-head h2{font-size:24px}.drawer-desc{font-size:14px;color:var(--muted);margin:7px 0 21px}.teacher-controls{display:grid;grid-template-columns:1fr 1fr;gap:9px}.teacher-controls .btn{font-size:14px;padding:10px;min-height:51px;box-shadow:none}.teacher-summary{display:flex;justify-content:space-between;background:#edf0e4;border-radius:14px;padding:12px 14px;font-size:14px;margin:23px 0 10px}.teacher-roster{display:grid;gap:7px;margin-bottom:20px}.teacher-row{display:flex;align-items:center;gap:10px;padding:10px 11px;text-align:right;border-radius:13px;background:#fff;border:1px solid var(--line);width:100%;min-height:58px}.teacher-row .row-name{font-size:14px;flex:1;font-weight:650}.teacher-row .row-state{font-size:11px;color:var(--muted);display:block;font-weight:400;margin-top:2px}.teacher-row.current{border-color:#7d9a61;background:#f0f7df}.teacher-note{font-size:12px;line-height:1.9;color:var(--muted);border-top:1px solid var(--line);padding-top:15px}.teacher-section{font-size:17px;margin-top:21px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:100;background:var(--ink);color:white;border-radius:16px;padding:12px 22px;box-shadow:0 6px 25px #0002;font-size:15px;max-width:90%;text-align:center}.confetti-layer{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden}.confetti{position:absolute;top:-25px;width:10px;height:16px;border-radius:3px;animation:fall var(--duration) linear forwards;animation-delay:var(--delay)}.storage-notice{font-size:13px;padding:10px;background:#fff0cf;text-align:center;color:#73592e}.screen-reader{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes slide{from{transform:translateX(45px);opacity:.4}to{transform:translateX(0);opacity:1}}@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-7px) rotate(4deg)}}@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(730deg)}}
+@media(min-width:1500px){body{font-size:20px}.main{padding-top:50px}.welcome-grid{min-height:510px}.welcome-copy h1{font-size:68px}.student-name{font-size:17px}.question-card{padding:34px 40px}.question-card h1{font-size:34px}.answer{min-height:88px;font-size:25px}}
+@media(max-width:1050px){.main{padding:28px 25px 20px}.welcome-grid{gap:28px}.welcome-copy h1{font-size:45px}.welcome-desc{font-size:17px}.journey-strip{grid-template-columns:repeat(4,1fr);gap:12px}.journey-intro{grid-column:1/-1;display:flex;align-items:center;gap:12px}.journey-item{gap:8px}.students-grid{grid-template-columns:repeat(3,1fr)}.game-intro-left .mini-mascot{display:none}.game-intro h1{font-size:27px}.game-intro-left .btn{font-size:17px}}
+@media(max-width:740px){.topbar{height:77px}.top-inner{padding:0 18px;gap:8px}.brand-title{font-size:16px}.brand-sub{font-size:10px}.brand-logo{width:39px;height:39px;border-radius:13px}.brand-logo svg{width:25px}.header-actions{gap:5px}.teacher-btn{padding:7px 11px;font-size:0;min-width:45px}.teacher-btn svg{width:22px}.icon-btn{width:43px;min-height:43px}.fullscreen-btn{display:none}.main{padding:24px 18px 15px}.welcome-grid{grid-template-columns:1fr;gap:24px}.welcome-copy{padding:0;text-align:center}.welcome-copy .eyebrow{justify-content:center}.welcome-copy h1{font-size:43px;margin:15px 0}.welcome-desc{margin:auto;max-width:380px}.welcome-actions{justify-content:center;margin-top:22px}.offline-note{justify-content:center}.art-wrap{max-width:460px;margin:auto;width:92%}.art-tag{font-size:12px;padding:7px 10px}.art-tag.one{right:-14px;top:35px}.art-tag.two{left:-10px;bottom:30px}.journey-strip{margin-top:28px;grid-template-columns:1fr 1fr;gap:20px}.journey-intro{justify-content:center}.journey-item{justify-content:center}.students-grid{grid-template-columns:1fr 1fr;gap:10px}.student-card{flex-direction:column;gap:5px;text-align:center;padding:12px 9px;min-height:160px}.student-name{font-size:14px}.student-meta{justify-content:center}.avatar{width:44px;height:50px}.game-intro{padding:23px 20px;flex-direction:column;align-items:stretch;gap:19px;text-align:center}.game-intro .eyebrow{justify-content:center}.game-intro h1{font-size:28px}.game-intro p{font-size:14px}.game-intro-left{justify-content:center}.game-intro-left .btn{width:100%}.stats{gap:7px;flex-wrap:wrap;margin:18px 0}.stat{font-size:12px;padding:6px 10px;flex:1;justify-content:center;white-space:nowrap}.stat b{font-size:17px}.section-heading{align-items:stretch;flex-direction:column;gap:12px}.search{width:100%}.filters{gap:7px}.filter{font-size:13px;padding:7px 12px}.round-top{align-items:flex-start;gap:9px}.hero-chip strong{font-size:15px;max-width:210px}.hero-chip small{font-size:12px}.back-btn{font-size:12px;white-space:nowrap;padding:7px 0}.back-btn svg{width:15px}.path-stop{font-size:0}.path-line{width:35px;margin:0 6px}.question-card{padding:22px 16px;border-radius:23px}.question-card h1{font-size:24px}.visual{font-size:24px;letter-spacing:0;padding:10px 12px}.options{gap:10px}.answer{font-size:18px;padding:12px 9px;min-height:79px;gap:7px}.answer-letter{width:26px;height:26px;font-size:12px;border-radius:8px}.round-actions .btn{font-size:16px;padding:12px 15px;min-height:54px;flex:1;white-space:nowrap}.result h2{font-size:21px}.result p{font-size:14px}.final-intro h1{font-size:35px}.award-card{flex-direction:column;text-align:center;padding:15px 10px;gap:7px}.award-name{font-size:14px}.award-stars{justify-content:center}.final-stats{flex-wrap:wrap}.final-actions .btn{font-size:16px}.dialog{padding:27px 20px}.dialog h2{font-size:24px}.drawer{padding:22px 18px}.footer{font-size:11px;padding-top:22px}.pause-btn{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.confetti-layer{display:none}}
+@media(max-height:850px) and (min-width:741px){.topbar{height:78px}.main{padding-top:22px}.round-layout .path-steps{display:none}.round-top{margin-bottom:13px}.question-card{padding:18px 30px 20px}.question-card h1{font-size:28px}.visual{font-size:27px;line-height:1.8;margin:9px auto 12px}.question-card .options{margin-top:14px;gap:10px}.answer{min-height:64px}.round-actions{margin-top:14px}.round-help{margin-top:10px}.round-layout+.footer{padding-top:12px}.feedback{margin-top:8px}}
+@media print{.topbar,.footer,.final-actions,.overlay,.confetti-layer{display:none!important}.main{padding:0}.students-grid{grid-template-columns:repeat(3,1fr)}.award-card{break-inside:avoid}body{background:white}}
+input,textarea,select{font:inherit;color:inherit}textarea{resize:vertical}textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #1b7fa5;outline-offset:3px}
+.bank-entry{width:100%;margin-top:17px;justify-content:space-between;background:#e6edcf;border:1px solid #ccd9ad;box-shadow:none!important}.bank-entry small{font-size:12px;font-weight:500}.bank-entry span{text-align:right}
+.bank-overlay{padding:22px}.bank-panel{background:var(--paper);border-radius:27px;width:min(980px,100%);max-height:calc(100dvh - 44px);overflow-y:auto;padding:26px;box-shadow:0 18px 70px #173c3033;scrollbar-gutter:stable;animation:enter .2s}
+.bank-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.bank-header h2{font-size:28px;margin:4px 0 8px}.bank-header p{font-size:14px;color:var(--muted)}.bank-actions{display:flex;gap:8px;align-items:center;flex-shrink:0}.bank-actions .btn{font-size:16px;min-height:49px;padding:10px 17px;box-shadow:none}.bank-toolbar{display:grid;grid-template-columns:1fr 220px;gap:13px;margin:22px 0 14px}.bank-toolbar label{display:grid;gap:5px;font-size:13px;font-weight:700}.bank-toolbar input,.bank-toolbar select{width:100%;background:#fff;border:1px solid #cdd8c6;border-radius:13px;padding:11px 13px;min-height:48px}.bank-summary{font-size:13px;color:var(--muted);margin-bottom:15px}.bank-list{display:grid;gap:13px}.bank-question{padding:19px 20px;border:1px solid #dce4d5;border-radius:20px;background:white;overflow-wrap:anywhere}.bank-question h3{font-size:19px;line-height:1.8;margin:9px 0}.bank-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.bank-card-top .question-category{margin:0;font-size:12px;padding:4px 10px}.bank-number{font-size:12px;color:var(--muted);white-space:nowrap}.bank-visual{background:#f2f6e9;border-radius:12px;padding:10px 14px;font-size:18px;font-weight:600;line-height:1.9;margin:9px 0;white-space:pre-wrap}.bank-details{margin-top:9px}.bank-details summary{cursor:pointer;color:#365f4e;font-size:14px;font-weight:750;min-height:44px;padding:10px 0}.bank-options{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 12px}.bank-option{padding:9px 12px;border:1px solid #e1e6da;background:#f8faf4;border-radius:11px;font-size:15px;line-height:1.8}.bank-option.correct{border-color:#a6c777;background:#eff7dd}.bank-option small{display:block;color:#4e6e30;font-size:12px;font-weight:700}.bank-explanation{font-size:14px;line-height:1.9;color:var(--muted);white-space:pre-wrap}.bank-card-actions{display:flex;justify-content:flex-end;gap:8px;border-top:1px solid #eef0e7;margin-top:12px;padding-top:12px}.bank-card-actions .btn{font-size:14px;min-height:43px;padding:7px 20px}.bank-footer{border-top:1px solid var(--line);margin-top:20px;padding-top:17px;display:flex;align-items:center;justify-content:space-between;gap:16px}.bank-footer p{font-size:12px;color:var(--muted)}.bank-footer .btn{white-space:nowrap}.bank-empty{padding:35px 20px;background:white;border:1px dashed #bdcdb1;border-radius:18px;text-align:center}.bank-empty h3{font-size:21px;margin-bottom:8px}.bank-empty p{font-size:15px;color:var(--muted)}.bank-empty-callout{background:#fff0d8;border:1px solid #e5c78f;border-radius:18px;padding:18px;margin-top:20px;display:flex;gap:20px;align-items:center;justify-content:space-between}.bank-empty-callout p{font-size:15px}.bank-empty-callout .btn{white-space:nowrap}.student-card:disabled{opacity:.62}
+.question-editor{max-width:800px}.editor-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.editor-field{display:grid;gap:6px;min-width:0}.editor-field.full{grid-column:1/-1}.editor-field>label{font-size:15px;font-weight:750}.editor-field label small{font-size:12px;font-weight:400;color:var(--muted)}.editor-field input,.editor-field textarea,.editor-field select{width:100%;border:1px solid #ccd7c4;border-radius:12px;background:#fff;padding:10px 13px;min-height:48px;line-height:1.7}.editor-field textarea{min-height:88px}.editor-field .field-help{font-size:12px;color:var(--muted)}.editor-options{border:0;padding:0;margin:0;grid-column:1/-1;min-width:0}.editor-options legend{font-size:16px;font-weight:750;margin-bottom:3px}.editor-options>p{font-size:13px;color:var(--muted);margin-bottom:10px}.editor-option{display:flex;gap:12px;align-items:center;padding:10px 12px;background:white;border:1px solid #d8e0d0;border-radius:13px;margin-bottom:9px}.editor-option:has(input[type=radio]:checked){border-color:#95b674;background:#f0f7e1}.correct-choice{min-width:57px;display:grid;justify-items:center;gap:3px;cursor:pointer;font-size:13px;font-weight:700}.correct-choice input{width:21px;height:21px;accent-color:var(--green);margin:0}.editor-option>input{flex:1;min-width:0;background:transparent;border:0;border-bottom:1px solid #d5deca;padding:8px 10px;min-height:45px}.question-errors{background:#fff0eb;color:#8e3325;padding:13px 17px;border:1px solid #e5b5a8;border-radius:13px;font-size:14px;margin-top:20px;line-height:1.8}.question-errors:focus{outline:none}.question-errors ul{margin:3px 0;padding-inline-start:20px}.editor-note{background:#f4ebce;color:#725c20;border-radius:12px;padding:12px 14px;font-size:13px;margin-top:15px}.editor-footer{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:19px;margin-top:22px}.editor-footer .btn{font-size:16px;min-height:52px}.discard-notice{margin-top:18px;padding:16px;border-radius:15px;border:1px solid #e3c481;background:#fff4d8}.discard-notice p{font-size:15px;margin-bottom:11px}.discard-actions{display:flex;gap:9px;flex-wrap:wrap}.discard-actions .btn{font-size:14px;min-height:46px}.delete-question-preview{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px;margin:15px 0;max-height:150px;overflow:auto;color:var(--ink)!important;font-weight:650}.filter:disabled{opacity:.42;cursor:default}
+@media(max-width:740px){.bank-overlay{padding:9px}.bank-panel{max-height:calc(100dvh - 18px);padding:18px 15px;border-radius:21px;scrollbar-gutter:auto}.bank-header{flex-wrap:wrap;gap:12px}.bank-header h2{font-size:25px}.bank-header>div:first-child{flex:1;min-width:190px}.bank-actions{width:100%;justify-content:space-between}.bank-toolbar{grid-template-columns:1fr;margin-top:18px;gap:10px}.bank-question{padding:15px 13px}.bank-question h3{font-size:18px}.bank-options{grid-template-columns:1fr}.bank-card-top{align-items:flex-start;gap:7px}.bank-card-top .question-category{font-size:11px}.bank-footer{flex-direction:column;align-items:stretch}.bank-footer p{text-align:center}.bank-empty-callout{flex-direction:column;align-items:stretch;gap:12px}.editor-grid{grid-template-columns:1fr;gap:14px}.editor-field.full,.editor-options{grid-column:1}.editor-field textarea{min-height:95px}.editor-option{padding:8px;gap:5px}.correct-choice{min-width:42px}.editor-footer{gap:9px}.editor-footer .btn{padding:10px 13px;font-size:15px;flex:1}.bank-actions .icon-btn{min-height:48px;width:48px}.bank-entry{font-size:17px}.question-editor .bank-header>div:first-child{min-width:180px}}
+
+</style>
+</head>
+<body>
+<div id="storageNotice" class="storage-notice" hidden>تعذّر حفظ التقدم على هذا الجهاز. أبقي الصفحة مفتوحة للاحتفاظ بالنجوم.</div>
+<header class="topbar"><div class="top-inner">
+<div class="brand"><div class="brand-logo" id="brandLogo"></div><div><div class="brand-title">مغامرة أبطال الفصل</div><div class="brand-sub">لغتي الجميلة • الصف الثاني</div></div></div>
+<div class="header-actions">
+<button class="icon-btn pause-btn" id="pauseButton" data-action="pause" aria-label="إيقاف مؤقت" title="إيقاف مؤقت" hidden></button>
+<button class="icon-btn" id="soundButton" data-action="sound" aria-label="تشغيل الأصوات" title="تشغيل الأصوات" aria-pressed="false"></button>
+<button class="icon-btn fullscreen-btn" id="fullscreenButton" data-action="fullscreen" aria-label="ملء الشاشة" title="ملء الشاشة"></button>
+<button class="teacher-btn" data-action="teacher"><span id="teacherIcon"></span><span>لوحة المعلمة</span></button>
+</div></div></header>
+<main class="main" id="main"></main>
+<div id="overlayRoot"></div>
+<div id="confetti" class="confetti-layer" aria-hidden="true"></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="announcer" class="screen-reader" aria-live="polite" aria-atomic="true"></div>
+<script>
+"use strict";
+const STUDENTS = ["الطالب ١","الطالب ٢","الطالب ٣","الطالب ٤","الطالب ٥","الطالب ٦","الطالب ٧","الطالب ٨","الطالب ٩","الطالب ١٠","الطالب ١١","الطالب ١٢","الطالب ١٣","الطالب ١٤","الطالب ١٥","الطالب ١٦","الطالب ١٧","الطالب ١٨","الطالب ١٩","الطالب ٢٠","الطالب ٢١","الطالب ٢٢","الطالب ٢٣","الطالب ٢٤","الطالب ٢٥","الطالب ٢٦","الطالب ٢٧","الطالب ٢٨","الطالب ٢٩","الطالب ٣٠","الطالب ٣١","الطالب ٣٢","الطالب ٣٣","الطالب ٣٤","الطالب ٣٥","الطالب ٣٦"];
+/* تحديات مادة لغتي وفق المهارات المحددة للصف الثاني الابتدائي. */
+window.QUESTIONS = [
+  {
+    "id": "style-01",
+    "category": "styles",
+    "skill": "الاستثناء",
+    "prompt": "حضر الطلاب، وغاب خالد وحده. أكمل الجملة.",
+    "visual": "حضرَ الطلابُ … خالدًا.",
+    "options": [
+      "إلّا",
+      "ثمَّ",
+      "أو",
+      "لأنَّ"
+    ],
+    "answer": 0,
+    "explanation": "حضرَ الطلابُ إلّا خالدًا. كلمة «إلّا» تبيّن أن خالدًا لم يحضر."
+  },
+  {
+    "id": "style-02",
+    "category": "styles",
+    "skill": "الاستثناء",
+    "prompt": "اختر الجملة التي تقول إن سالمًا وحده لم يسافر.",
+    "options": [
+      "سافرَ سالمٌ مع الأصدقاءِ.",
+      "سافرَ الأصدقاءُ إلّا سالمًا.",
+      "سافرَ سالمٌ وحدَهُ.",
+      "لم يسافرْ أحدٌ من الأصدقاءِ."
+    ],
+    "answer": 1,
+    "explanation": "«سافرَ الأصدقاءُ إلّا سالمًا» تعني أن سالمًا لم يسافر، وأن بقية الأصدقاء سافروا."
+  },
+  {
+    "id": "style-03",
+    "category": "styles",
+    "skill": "الاستثناء",
+    "prompt": "اقرأ الجملة. ما الذي بقي مغلقًا؟",
+    "visual": "فتحتُ الأبوابَ إلّا بابًا.",
+    "options": [
+      "جميعُ الأبوابِ",
+      "نافذةٌ",
+      "بابٌ واحدٌ",
+      "لم يبقَ بابٌ مغلقًا"
+    ],
+    "answer": 2,
+    "explanation": "«إلّا بابًا» تعني أن بابًا واحدًا لم يُفتح."
+  },
+  {
+    "id": "style-04",
+    "category": "styles",
+    "skill": "الاستثناء",
+    "prompt": "أي كلمة تبيّن أن سعيدًا لم يشارك في اللعب؟",
+    "visual": "لعبَ الأطفالُ إلّا سعيدًا.",
+    "options": [
+      "لعبَ",
+      "الأطفالُ",
+      "سعيدًا",
+      "إلّا"
+    ],
+    "answer": 3,
+    "explanation": "كلمة «إلّا» تخرج سعيدًا من الأطفال الذين لعبوا."
+  },
+  {
+    "id": "style-05",
+    "category": "styles",
+    "skill": "التفضيل",
+    "prompt": "أحمد طويل، وسالم قصير. أكمل المقارنة.",
+    "visual": "أحمدُ … من سالمٍ.",
+    "options": [
+      "أطولُ",
+      "طويلٌ",
+      "طولٌ",
+      "طويلةٌ"
+    ],
+    "answer": 0,
+    "explanation": "نقول: أحمدُ أطولُ من سالمٍ. نستخدم «أطول» للمقارنة في الطول."
+  },
+  {
+    "id": "style-06",
+    "category": "styles",
+    "skill": "التفضيل",
+    "prompt": "سعيد يجري بسرعة تزيد على سرعة خالد. أكمل المقارنة.",
+    "visual": "سعيدٌ … من خالدٍ.",
+    "options": [
+      "سريعٌ",
+      "أسرعُ",
+      "سرعةٌ",
+      "سريعةٌ"
+    ],
+    "answer": 1,
+    "explanation": "نقول: سعيدٌ أسرعُ من خالدٍ. نستخدم «أسرع» للمقارنة في السرعة."
+  },
+  {
+    "id": "style-07",
+    "category": "styles",
+    "skill": "التفضيل",
+    "prompt": "أكمل بكلمة على وزن «أفعل» للمقارنة في الجمال.",
+    "visual": "هذا الخطُّ … من ذلك الخطِّ.",
+    "options": [
+      "جميلٌ",
+      "جمالٌ",
+      "أجملُ",
+      "جميلةٌ"
+    ],
+    "answer": 2,
+    "explanation": "«أجمل» على وزن «أفعل». نقول: هذا الخطُّ أجملُ من ذلك الخطِّ."
+  },
+  {
+    "id": "style-08",
+    "category": "styles",
+    "skill": "التفضيل",
+    "prompt": "أكمل بكلمة على وزن «أفعل» للمقارنة في القرب.",
+    "visual": "بيتي … إلى المدرسةِ من بيتِ صديقي.",
+    "options": [
+      "قريبٌ",
+      "قربٌ",
+      "قريبةٌ",
+      "أقربُ"
+    ],
+    "answer": 3,
+    "explanation": "«أقرب» على وزن «أفعل»، ونستخدمها للمقارنة في القرب."
+  },
+  {
+    "id": "style-09",
+    "category": "styles",
+    "skill": "الدعاء",
+    "prompt": "ساعدك زميلك، وهو أمامك. اختر دعاء تشكره به.",
+    "options": [
+      "جزاكَ اللهُ خيرًا.",
+      "أينَ كتابُكَ؟",
+      "أغلقِ البابَ.",
+      "هذا قلمي."
+    ],
+    "answer": 0,
+    "explanation": "نقول لمن يساعدنا وهو أمامنا: جزاكَ اللهُ خيرًا."
+  },
+  {
+    "id": "style-10",
+    "category": "styles",
+    "skill": "الدعاء",
+    "prompt": "تتحدث عن زميل مريض غير حاضر. أكمل الدعاء له.",
+    "visual": "… اللهُ وعافاهُ.",
+    "options": [
+      "شفاكَ",
+      "شفاهُ",
+      "شفاني",
+      "شفانا"
+    ],
+    "answer": 1,
+    "explanation": "نقول عن المريض غير الحاضر: شفاهُ اللهُ وعافاهُ."
+  },
+  {
+    "id": "style-11",
+    "category": "styles",
+    "skill": "الدعاء",
+    "prompt": "اختر دعاء تطلب فيه الرحمة لوالديك.",
+    "options": [
+      "أينَ أبي وأمّي؟",
+      "أحبُّ أبي وأمّي.",
+      "ربِّ ارحمْ أبي وأمّي.",
+      "أساعدُ أبي وأمّي."
+    ],
+    "answer": 2,
+    "explanation": "«ربِّ ارحمْ أبي وأمّي» دعاء نطلب فيه الرحمة للوالدين."
+  },
+  {
+    "id": "style-12",
+    "category": "styles",
+    "skill": "الدعاء",
+    "prompt": "أمامك زميل سيؤدي اختبارًا. اختر دعاء تقوله له بالتوفيق.",
+    "options": [
+      "هلْ معكَ قلمٌ؟",
+      "افتحْ كتابَكَ.",
+      "الاختبارُ غدًا.",
+      "وفّقكَ اللهُ."
+    ],
+    "answer": 3,
+    "explanation": "نقول لزميلنا وهو أمامنا: وفّقكَ اللهُ."
+  },
+  {
+    "id": "style-13",
+    "category": "styles",
+    "skill": "التعجب",
+    "prompt": "رأيت حديقة جميلة. اختر جملة تعجب تبدأ بكلمة «ما».",
+    "options": [
+      "ما أجملَ الحديقةَ!",
+      "الحديقةُ جميلةٌ.",
+      "هلِ الحديقةُ جميلةٌ؟",
+      "اذهبْ إلى الحديقةِ."
+    ],
+    "answer": 0,
+    "explanation": "نقول متعجبين من جمال الحديقة: ما أجملَ الحديقةَ!"
+  },
+  {
+    "id": "style-14",
+    "category": "styles",
+    "skill": "التعجب",
+    "prompt": "أكمل جملة التعجب من جمال السماء.",
+    "visual": "ما … السماءَ!",
+    "options": [
+      "جميلةٌ",
+      "أجملَ",
+      "جمالُ",
+      "جميلٌ"
+    ],
+    "answer": 1,
+    "explanation": "جملة التعجب الصحيحة هي: ما أجملَ السماءَ!"
+  },
+  {
+    "id": "style-15",
+    "category": "styles",
+    "skill": "التعجب",
+    "prompt": "اختر جملة نتعجب بها من نظافة الفصل.",
+    "options": [
+      "هلِ الفصلُ نظيفٌ؟",
+      "نظِّفِ الفصلَ.",
+      "ما أنظفَ الفصلَ!",
+      "الفصلُ أنظفُ من الساحةِ."
+    ],
+    "answer": 2,
+    "explanation": "«ما أنظفَ الفصلَ!» جملة تعجب من نظافة الفصل."
+  },
+  {
+    "id": "style-16",
+    "category": "styles",
+    "skill": "التعجب",
+    "prompt": "أكمل جملة التعجب من لطف الطفل.",
+    "visual": "ما … الطفلَ!",
+    "options": [
+      "لطيفٌ",
+      "لطفُ",
+      "لطيفةٌ",
+      "ألطفَ"
+    ],
+    "answer": 3,
+    "explanation": "نقول متعجبين من لطف الطفل: ما ألطفَ الطفلَ!"
+  },
+  {
+    "id": "style-17",
+    "category": "styles",
+    "skill": "التوكيد بكل",
+    "prompt": "أكمل بكلمة تؤكد أن جميع الطلاب حضروا.",
+    "visual": "حضرَ الطلابُ … .",
+    "options": [
+      "كلُّهم",
+      "بعضُهم",
+      "أحدُهم",
+      "طالبٌ"
+    ],
+    "answer": 0,
+    "explanation": "حضرَ الطلابُ كلُّهم. كلمة «كلُّهم» تؤكد حضور جميع الطلاب."
+  },
+  {
+    "id": "style-18",
+    "category": "styles",
+    "skill": "التوكيد بكل",
+    "prompt": "أكمل بكلمة تؤكد أنك قرأت القصة كاملة.",
+    "visual": "قرأتُ القصةَ … .",
+    "options": [
+      "كلَّهم",
+      "كلَّها",
+      "كلَّهنَّ",
+      "كلَّهما"
+    ],
+    "answer": 1,
+    "explanation": "قرأتُ القصةَ كلَّها. كلمة «كلَّها» تؤكد أنني قرأت القصة كاملة."
+  },
+  {
+    "id": "style-19",
+    "category": "styles",
+    "skill": "التوكيد بكل",
+    "prompt": "ما معنى كلمة «كلُّهم» في الجملة؟",
+    "visual": "لعبَ الأطفالُ كلُّهم.",
+    "options": [
+      "طفلٌ واحدٌ",
+      "بعضُ الأطفالِ",
+      "جميعُ الأطفالِ",
+      "لم يلعبْ أحدٌ"
+    ],
+    "answer": 2,
+    "explanation": "«كلُّهم» تعني جميع الأطفال؛ شاركوا جميعًا في اللعب."
+  },
+  {
+    "id": "style-20",
+    "category": "styles",
+    "skill": "التوكيد بكل",
+    "prompt": "أكمل بكلمة تؤكد أن جميع الطالبات حضرن.",
+    "visual": "حضرتِ الطالباتُ … .",
+    "options": [
+      "كلُّه",
+      "كلُّها",
+      "كلُّهم",
+      "كلُّهنَّ"
+    ],
+    "answer": 3,
+    "explanation": "حضرتِ الطالباتُ كلُّهنَّ. كلمة «كلُّهنَّ» تؤكد حضور جميع الطالبات."
+  },
+  {
+    "id": "form-01",
+    "category": "forms",
+    "skill": "المفرد والمثنى والجمع",
+    "prompt": "ما مثنّى كلمة «كتاب»؟",
+    "options": [
+      "كتب",
+      "كتابان",
+      "كاتب",
+      "مكتبة"
+    ],
+    "answer": 1,
+    "explanation": "كتابان هي مثنّى كتاب، وتدلّ على كتاب وكتاب."
+  },
+  {
+    "id": "form-02",
+    "category": "forms",
+    "skill": "المفرد والمثنى والجمع",
+    "prompt": "ما جمع كلمة «قلم»؟",
+    "options": [
+      "قلمان",
+      "قلم",
+      "أقلام",
+      "مقلمة"
+    ],
+    "answer": 2,
+    "explanation": "أقلام هي جمع قلم، وتدلّ على أكثر من قلمين."
+  },
+  {
+    "id": "form-03",
+    "category": "forms",
+    "skill": "المفرد والمثنى والجمع",
+    "prompt": "ما مفرد كلمة «زهور»؟",
+    "options": [
+      "زهرتان",
+      "حديقة",
+      "أزهار",
+      "زهرة"
+    ],
+    "answer": 3,
+    "explanation": "زهرة هي المفرد، وزهور هي الجمع."
+  },
+  {
+    "id": "form-04",
+    "category": "forms",
+    "skill": "المفرد والمثنى والجمع",
+    "prompt": "ما مثنّى كلمة «طالبة»؟",
+    "options": [
+      "طالبتان",
+      "طالبات",
+      "طالبة",
+      "طالب"
+    ],
+    "answer": 0,
+    "explanation": "طالبتان هي مثنّى طالبة، وتدلّ على طالبة وطالبة."
+  },
+  {
+    "id": "form-05",
+    "category": "forms",
+    "skill": "المفرد والمثنى والجمع",
+    "prompt": "ما جمع كلمة «معلّمة»؟",
+    "options": [
+      "معلّمتان",
+      "معلّمة",
+      "معلّمات",
+      "تعليم"
+    ],
+    "answer": 2,
+    "explanation": "معلّمات هي جمع معلّمة، وتدلّ على أكثر من معلّمتين."
+  },
+  {
+    "id": "form-06",
+    "category": "forms",
+    "skill": "المفرد والمثنى والجمع",
+    "prompt": "ما مفرد كلمة «ولدان»؟",
+    "options": [
+      "أولاد",
+      "ولد",
+      "بنتان",
+      "بنات"
+    ],
+    "answer": 1,
+    "explanation": "ولد هي المفرد، وولدان هي المثنّى."
+  },
+  {
+    "id": "form-07",
+    "category": "forms",
+    "skill": "التذكير والتأنيث",
+    "prompt": "ما مؤنّث كلمة «معلّم»؟",
+    "options": [
+      "معلّمان",
+      "معلّمون",
+      "تعليم",
+      "معلّمة"
+    ],
+    "answer": 3,
+    "explanation": "نقول عن الرجل: معلّم، وعن المرأة: معلّمة."
+  },
+  {
+    "id": "form-08",
+    "category": "forms",
+    "skill": "التذكير والتأنيث",
+    "prompt": "ما مذكّر كلمة «طبيبة»؟",
+    "options": [
+      "طبيب",
+      "طبيبتان",
+      "طبيبات",
+      "طبيبة"
+    ],
+    "answer": 0,
+    "explanation": "طبيب للمذكّر، وطبيبة للمؤنّث."
+  },
+  {
+    "id": "form-09",
+    "category": "forms",
+    "skill": "التذكير والتأنيث",
+    "prompt": "اختر الكلمة التي تكمل الجملة.",
+    "visual": "البنت …",
+    "options": [
+      "سعيد",
+      "سعيدان",
+      "سعيدة",
+      "سعداء"
+    ],
+    "answer": 2,
+    "explanation": "نقول: البنت سعيدة؛ لأنّ «البنت» مؤنّث."
+  },
+  {
+    "id": "form-10",
+    "category": "forms",
+    "skill": "التذكير والتأنيث",
+    "prompt": "اختر الكلمة التي تكمل الجملة.",
+    "visual": "الولد …",
+    "options": [
+      "نشيطات",
+      "نشيط",
+      "نشيطة",
+      "نشيطتان"
+    ],
+    "answer": 1,
+    "explanation": "نقول: الولد نشيط؛ لأنّ «الولد» مذكّر."
+  },
+  {
+    "id": "form-11",
+    "category": "forms",
+    "skill": "التذكير والتأنيث",
+    "prompt": "حوّل «هو يكتب» إلى المؤنّث.",
+    "options": [
+      "هي يكتب",
+      "هو تكتب",
+      "هو يكتب",
+      "هي تكتب"
+    ],
+    "answer": 3,
+    "explanation": "نقول للمذكّر: هو يكتب، وللمؤنّث: هي تكتب."
+  },
+  {
+    "id": "form-12",
+    "category": "forms",
+    "skill": "التذكير والتأنيث",
+    "prompt": "اختر الفعل المناسب لسارة.",
+    "visual": "سارة … الدرس.",
+    "options": [
+      "قرأتْ",
+      "قرأَ",
+      "قرأوا",
+      "قرأْنَ"
+    ],
+    "answer": 0,
+    "explanation": "نقول: سارة قرأتْ الدرس؛ لأنّ سارة بنت."
+  },
+  {
+    "id": "ref-01",
+    "category": "reference",
+    "skill": "أسماء الإشارة",
+    "prompt": "اختر اسم الإشارة المناسب.",
+    "visual": "… كتاب مفيد.",
+    "options": [
+      "هذه",
+      "هذا",
+      "هاتان",
+      "هؤلاء"
+    ],
+    "answer": 1,
+    "explanation": "هذا كتاب مفيد. نستخدم «هذا» للمفرد المذكّر."
+  },
+  {
+    "id": "ref-02",
+    "category": "reference",
+    "skill": "أسماء الإشارة",
+    "prompt": "اختر اسم الإشارة المناسب.",
+    "visual": "… وردة جميلة.",
+    "options": [
+      "هذا",
+      "هذان",
+      "هذه",
+      "هؤلاء"
+    ],
+    "answer": 2,
+    "explanation": "هذه وردة جميلة. نستخدم «هذه» للمفرد المؤنّث."
+  },
+  {
+    "id": "ref-03",
+    "category": "reference",
+    "skill": "أسماء الإشارة",
+    "prompt": "اختر اسم الإشارة المناسب.",
+    "visual": "… ولدان مهذّبان.",
+    "options": [
+      "هذا",
+      "هاتان",
+      "هؤلاء",
+      "هذان"
+    ],
+    "answer": 3,
+    "explanation": "هذان ولدان مهذّبان. نستخدم «هذان» للمثنّى المذكّر."
+  },
+  {
+    "id": "ref-04",
+    "category": "reference",
+    "skill": "أسماء الإشارة",
+    "prompt": "اختر اسم الإشارة المناسب.",
+    "visual": "… بنتان مجتهدتان.",
+    "options": [
+      "هاتان",
+      "هذه",
+      "هذان",
+      "هؤلاء"
+    ],
+    "answer": 0,
+    "explanation": "هاتان بنتان مجتهدتان. نستخدم «هاتان» للمثنّى المؤنّث."
+  },
+  {
+    "id": "ref-05",
+    "category": "reference",
+    "skill": "أسماء الإشارة",
+    "prompt": "اختر اسم الإشارة المناسب.",
+    "visual": "… أطفال سعداء.",
+    "options": [
+      "هذا",
+      "هذه",
+      "هؤلاء",
+      "هذان"
+    ],
+    "answer": 2,
+    "explanation": "هؤلاء أطفال سعداء. نشير بـ«هؤلاء» إلى جماعة من الأشخاص."
+  },
+  {
+    "id": "ref-06",
+    "category": "reference",
+    "skill": "الضمائر",
+    "prompt": "عندما أتحدّث عن نفسي، أيّ ضمير أستخدم؟",
+    "options": [
+      "هو",
+      "أنا",
+      "هي",
+      "أنتَ"
+    ],
+    "answer": 1,
+    "explanation": "أستخدم «أنا» عندما أتحدّث عن نفسي."
+  },
+  {
+    "id": "ref-07",
+    "category": "reference",
+    "skill": "الضمائر",
+    "prompt": "أكمل ما يقوله الأطفال عن أنفسهم.",
+    "visual": "… نحبّ القراءة.",
+    "options": [
+      "هو",
+      "أنا",
+      "هي",
+      "نحن"
+    ],
+    "answer": 3,
+    "explanation": "نحن نحبّ القراءة. تستخدم الجماعة «نحن» للحديث عن نفسها."
+  },
+  {
+    "id": "ref-08",
+    "category": "reference",
+    "skill": "الضمائر",
+    "prompt": "أكمل ما تقوله لولد أمامك.",
+    "visual": "… مهذّب يا خالد.",
+    "options": [
+      "أنتَ",
+      "أنتِ",
+      "هي",
+      "نحن"
+    ],
+    "answer": 0,
+    "explanation": "أنتَ مهذّب يا خالد. نستخدم «أنتَ» عند مخاطبة ولد."
+  },
+  {
+    "id": "ref-09",
+    "category": "reference",
+    "skill": "الضمائر",
+    "prompt": "أكمل ما تقوله لبنت أمامك.",
+    "visual": "… مهذّبة يا سارة.",
+    "options": [
+      "أنتَ",
+      "هو",
+      "أنتِ",
+      "نحن"
+    ],
+    "answer": 2,
+    "explanation": "أنتِ مهذّبة يا سارة. نستخدم «أنتِ» عند مخاطبة بنت."
+  },
+  {
+    "id": "ref-10",
+    "category": "reference",
+    "skill": "الضمائر",
+    "prompt": "اختر الضمير الذي يحلّ محلّ «خالد».",
+    "visual": "خالد يقرأ قصّة.",
+    "options": [
+      "هي",
+      "هو",
+      "نحن",
+      "أنتِ"
+    ],
+    "answer": 1,
+    "explanation": "هو يقرأ قصّة. نستخدم «هو» عند الحديث عن خالد."
+  },
+  {
+    "id": "ref-11",
+    "category": "reference",
+    "skill": "الضمائر",
+    "prompt": "اختر الضمير الذي يحلّ محلّ «سارة».",
+    "visual": "سارة ترسم زهرة.",
+    "options": [
+      "هو",
+      "أنا",
+      "نحن",
+      "هي"
+    ],
+    "answer": 3,
+    "explanation": "هي ترسم زهرة. نستخدم «هي» عند الحديث عن سارة."
+  },
+  {
+    "id": "ref-12",
+    "category": "reference",
+    "skill": "الضمائر",
+    "prompt": "اختر الضمير الذي يحلّ محلّ «أنا وأخي».",
+    "visual": "أنا وأخي نرتّب الكتب.",
+    "options": [
+      "نحن",
+      "أنا",
+      "هو",
+      "أنتَ"
+    ],
+    "answer": 0,
+    "explanation": "نحن نرتّب الكتب. يشمل ضمير «نحن» المتكلّم ومن معه."
+  },
+  {
+    "id": "word-01",
+    "category": "words",
+    "skill": "الترادف",
+    "prompt": "أي كلمة لها معنى «سعيد»؟",
+    "options": [
+      "حزين",
+      "مسرور",
+      "غاضب",
+      "متعب"
+    ],
+    "answer": 1,
+    "explanation": "سعيد ومسرور كلمتان تدلّان على الفرح."
+  },
+  {
+    "id": "word-02",
+    "category": "words",
+    "skill": "الترادف",
+    "prompt": "اختر كلمة لها معنى «منزل».",
+    "options": [
+      "شارع",
+      "حديقة",
+      "باب",
+      "بيت"
+    ],
+    "answer": 3,
+    "explanation": "المنزل هو البيت الذي نسكن فيه."
+  },
+  {
+    "id": "word-03",
+    "category": "words",
+    "skill": "الترادف",
+    "prompt": "ما معنى «عاد» في هذه الجملة؟",
+    "visual": "عادَ فَوَّازٌ إلى بَيْتِهِ.",
+    "options": [
+      "رجع",
+      "جلس",
+      "نام",
+      "لعب"
+    ],
+    "answer": 0,
+    "explanation": "عاد فواز إلى بيته، أي رجع إليه."
+  },
+  {
+    "id": "word-04",
+    "category": "words",
+    "skill": "الترادف",
+    "prompt": "أي كلمة لها معنى «جَمِيل»؟",
+    "options": [
+      "بعيد",
+      "قديم",
+      "حَسَن",
+      "صعب"
+    ],
+    "answer": 2,
+    "explanation": "جميل وحسن كلمتان متقاربتان في المعنى."
+  },
+  {
+    "id": "word-05",
+    "category": "words",
+    "skill": "الترادف",
+    "prompt": "اختر كلمة لها معنى «شُجَاع».",
+    "options": [
+      "خائف",
+      "جَرِيء",
+      "نائم",
+      "جائع"
+    ],
+    "answer": 1,
+    "explanation": "الشجاع هو الجريء الذي يواجه ما يخاف منه."
+  },
+  {
+    "id": "word-06",
+    "category": "words",
+    "skill": "التضاد",
+    "prompt": "ما عكس كلمة «قريب»؟",
+    "options": [
+      "صغير",
+      "جديد",
+      "سريع",
+      "بعيد"
+    ],
+    "answer": 3,
+    "explanation": "قريب وبعيد كلمتان متضادّتان."
+  },
+  {
+    "id": "word-07",
+    "category": "words",
+    "skill": "التضاد",
+    "prompt": "اختر عكس كلمة «طويل».",
+    "options": [
+      "قصير",
+      "كبير",
+      "واسع",
+      "نظيف"
+    ],
+    "answer": 0,
+    "explanation": "عكس طويل هو قصير."
+  },
+  {
+    "id": "word-08",
+    "category": "words",
+    "skill": "التضاد",
+    "prompt": "ما عكس كلمة «دَخَلَ»؟",
+    "options": [
+      "جَلَسَ",
+      "كَتَبَ",
+      "خَرَجَ",
+      "ضَحِكَ"
+    ],
+    "answer": 2,
+    "explanation": "دخل وخرج فعلان متضادّان."
+  },
+  {
+    "id": "word-09",
+    "category": "words",
+    "skill": "التضاد",
+    "prompt": "اختر عكس كلمة «نظيف».",
+    "options": [
+      "جميل",
+      "مُتَّسِخ",
+      "مرتب",
+      "جديد"
+    ],
+    "answer": 1,
+    "explanation": "عكس نظيف هو متّسخ."
+  },
+  {
+    "id": "word-10",
+    "category": "words",
+    "skill": "التضاد",
+    "prompt": "ما عكس كلمة «هادئ»؟",
+    "options": [
+      "لطيف",
+      "قريب",
+      "مريح",
+      "صاخب"
+    ],
+    "answer": 3,
+    "explanation": "هادئ عكس صاخب، أي كثير الضجيج."
+  },
+  {
+    "id": "word-11",
+    "category": "words",
+    "skill": "حروف العطف",
+    "prompt": "أكمل بحرف يجمع اسمي الصديقين.",
+    "visual": "حَضَرَ فَوَّازٌ … نَاصِرٌ.",
+    "options": [
+      "وَ",
+      "إِلَى",
+      "مِنْ",
+      "فِي"
+    ],
+    "answer": 0,
+    "explanation": "حضر فواز وناصر. الواو تجمع بين الاسمين."
+  },
+  {
+    "id": "word-12",
+    "category": "words",
+    "skill": "حروف العطف",
+    "prompt": "أي حرف يجمع بين الكلمتين دون أن يحدّد الترتيب؟",
+    "visual": "قَرَأْتُ قِصَّةً وَقَصِيدَةً.",
+    "options": [
+      "ثم",
+      "إلا",
+      "الواو",
+      "الفاء"
+    ],
+    "answer": 2,
+    "explanation": "الواو تجمع القصة والقصيدة، ولا تخبرنا أيهما قرأنا أولًا."
+  },
+  {
+    "id": "word-13",
+    "category": "words",
+    "skill": "حروف العطف",
+    "prompt": "أي حرف يدلّ على أن الدخول جاء مباشرة بعد فتح الباب؟",
+    "options": [
+      "الواو",
+      "الفاء",
+      "ثم",
+      "إلا"
+    ],
+    "answer": 1,
+    "explanation": "نقول: فتح فواز الباب فدخل. الفاء تدلّ على التتابع دون انتظار."
+  },
+  {
+    "id": "word-14",
+    "category": "words",
+    "skill": "حروف العطف",
+    "prompt": "أي حرف يربط الحدثين ويدلّ على حدوث الإجابة فورًا؟",
+    "visual": "سَأَلَ الْمُعَلِّمُ … أَجَابَ الطَّالِبُ فَوْرًا.",
+    "options": [
+      "ثم",
+      "إلا",
+      "الواو",
+      "الفاء"
+    ],
+    "answer": 3,
+    "explanation": "سأل المعلم فأجاب الطالب فورًا. الفاء تدلّ على التتابع دون انتظار."
+  },
+  {
+    "id": "word-15",
+    "category": "words",
+    "skill": "حروف العطف",
+    "prompt": "بأي كلمة نربط الحدثين لنبيّن أن اللعب جاء بعد وقت؟",
+    "visual": "أَنْهَيْتُ وَاجِبِي، وَبَعْدَ وَقْتٍ لَعِبْتُ.",
+    "options": [
+      "ثم",
+      "الفاء",
+      "الواو",
+      "إلا"
+    ],
+    "answer": 0,
+    "explanation": "نقول: أنهيت واجبي ثم لعبت. ثم تدلّ على الترتيب مع وجود وقت بين الحدثين."
+  },
+  {
+    "id": "word-16",
+    "category": "words",
+    "skill": "حروف العطف",
+    "prompt": "اختَر ما يدلّ على أن القراءة جاءت بعد استراحة.",
+    "visual": "كَتَبْتُ دَرْسِي … قَرَأْتُ قِصَّةً بَعْدَ اسْتِرَاحَةٍ.",
+    "options": [
+      "الواو",
+      "الفاء",
+      "ثم",
+      "إلا"
+    ],
+    "answer": 2,
+    "explanation": "كتبت درسي ثم قرأت قصة بعد استراحة. نستخدم ثم للترتيب مع الانتظار."
+  }
+];
+
+const CATEGORIES = {
+ styles:{name:'أساليب لغتي',short:'أساليب',icon:'✦',class:'cat-styles',label:'أساليب لغتي'},
+ forms:{name:'أحوّل الكلمات',short:'تحويل',icon:'↔',class:'cat-forms',label:'أحوّل الكلمات'},
+ reference:{name:'أشير وأتحدّث',short:'إشارة وضمائر',icon:'◉',class:'cat-reference',label:'أشير وأتحدّث'},
+ words:{name:'معانٍ وروابط',short:'معانٍ وروابط',icon:'✧',class:'cat-words',label:'معانٍ وروابط'}
+};
+const $ = s => document.querySelector(s);
+const arabic = n => String(n).replace(/\d/g,c=>'٠١٢٣٤٥٦٧٨٩'[c]);
+const esc = v => String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='garage-studio-demo-class-heroes-v1';
+const signature=STUDENTS.join('|');
+const blank=()=>({version:1,signature,started:false,stars:STUDENTS.map(()=>0),drawn:[],used:[],category:'all',current:null,round:null,view:'welcome',cycle:1,sound:false});
+let state=blank(),paused=false,modal=null,lastFocus=null,toastTimer=null,audioContext=null;
+const icons={
+ star:'<path d="m12 2 3 6.2 6.8 1-4.9 4.8 1.2 6.8L12 17.6l-6.1 3.2 1.2-6.8-4.9-4.8 6.8-1z"/>',
+ arrow:'<path d="M5 12h14m-5-5 5 5-5 5"/>',
+ shuffle:'<path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c2.5 0 4-3 6-6s3.5-6 6-6h3m-4-4 4 4-4 4"/>',
+ teacher:'<rect x="3" y="3" width="18" height="14" rx="3"/><path d="M8 21h8m-4-4v4M7 8h6m-6 4h10"/>',
+ sound:'<path d="m4 9 4 0 5-5v16l-5-5H4zM17 8c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/>',
+ mute:'<path d="m4 9 4 0 5-5v16l-5-5H4zM17 9l5 6m0-6-5 6"/>',
+ full:'<path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/>',
+ pause:'<path d="M8 5v14M16 5v14" stroke-width="4"/>',
+ play:'<path d="m8 4 12 8-12 8z"/>',
+ check:'<path d="m5 12 4 4L19 6"/>',
+ close:'<path d="m6 6 12 12M6 18 18 6"/>',
+ refresh:'<path d="M20 7v5h-5M4 17v-5h5M5 8a7 7 0 0 1 12-3l3 4M4 15l3 4a7 7 0 0 0 12-3"/>',
+ flag:'<path d="M5 21V3m0 1c5-5 9 4 14-1v11c-5 5-9-4-14 1"/>',
+ shield:'<path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6zM8 12l3 3 5-6"/>'
+};
+function icon(name){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(icons[name]||icons.star)+'</svg>'}
+function mascot(index,cls='avatar'){
+ const colors=[['#f4b371','#f9d5b0'],['#8bc4d8','#d1ebf3'],['#b2ca7e','#e3edc6'],['#d3acd5','#efdef0'],['#efa4af','#f8dce0'],['#9fb8e0','#dce7f8']];
+ const [body,light]=colors[index%colors.length];
+ return `<svg class="${cls}" viewBox="0 0 80 90" aria-hidden="true"><ellipse cx="40" cy="83" rx="26" ry="5" fill="#243f4310"/><path d="M17 44Q3 46 7 59M63 44q15 2 10 15" stroke="${body}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M29 70v10m22-10v10" stroke="#354b44" stroke-width="8" stroke-linecap="round"/><rect x="14" y="17" width="52" height="59" rx="24" fill="${body}"/><ellipse cx="40" cy="57" rx="20" ry="16" fill="${light}"/><circle cx="30" cy="42" r="3" fill="#243f43"/><circle cx="50" cy="42" r="3" fill="#243f43"/><path d="M35 51q5 6 10 0" fill="none" stroke="#243f43" stroke-width="2.6" stroke-linecap="round"/><circle cx="23" cy="49" r="4" fill="#e2786e" opacity=".5"/><circle cx="57" cy="49" r="4" fill="#e2786e" opacity=".5"/>${index%3===0?'<path d="M10 25q30-14 60 0" stroke="#47745a" stroke-width="9" stroke-linecap="round"/><path d="M23 20 27 5h26l5 15" fill="#6d9973"/><path d="M27 14h26" stroke="#e2d98e" stroke-width="5"/>':index%3===1?'<path d="M20 23q10-24 32-14l10 14" fill="#d97a4b"/><path d="M17 23h49" stroke="#af5b35" stroke-width="7" stroke-linecap="round"/>':'<path d="m27 18 1-12 12 6L51 4l4 15" fill="#efbe52"/>'}<path d="m37 61 3-6 3 6 6 1-5 4 1 6-5-3-5 3 1-6-5-4z" fill="#fff" opacity=".8"/></svg>`;
+}
+function landscape(){return `<svg class="adventure-art" viewBox="0 0 590 450" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d2edf2"/><stop offset="1" stop-color="#e8f4ea"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#fff" opacity=".45"/></pattern></defs>
+<rect width="590" height="450" fill="url(#sky)"/><rect width="590" height="450" fill="url(#dots)"/>
+<circle cx="458" cy="80" r="39" fill="#ffda78"/><path d="M447 81q10 12 21 0" stroke="#bc9450" fill="none" stroke-width="3" stroke-linecap="round"/><circle cx="446" cy="70" r="2.5" fill="#bc9450"/><circle cx="470" cy="70" r="2.5" fill="#bc9450"/>
+<g fill="#fff" opacity=".8"><path d="M63 86c-23 0-24-27-4-29 4-24 39-29 47-5 28-9 37 34 10 34z"/><path d="M281 65c-18 0-18-23-2-24 4-19 29-20 35-4 22-8 30 28 8 28z"/></g>
+<path d="M0 278q70-100 142-55 90-148 182-36 94-95 151 0 70-58 115 27v236H0" fill="#aecb9c"/><path d="M0 307q100-107 216-26 118-65 206 10 97-52 168-6v165H0" fill="#7fa983"/>
+<path d="M475 239q-80 25-37 70 34 36-58 38-99 2-54 103H140q-29-100 88-120 75-13 80-35 9-29 117-56z" fill="#f5e6b8"/><path d="M463 243q-76 37-46 63 31 28-65 54-87 21-90 90" stroke="#d1bd86" stroke-width="3" stroke-dasharray="8 12" fill="none"/>
+<g transform="translate(429 139)"><path d="M0 103V0" stroke="#5c6650" stroke-width="5"/><path d="M3 2h65l-14 20 14 19H3" fill="#f49a6a"/><path d="m29 12 4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1z" fill="#fff5d1"/></g>
+<g fill="#3d775c"><ellipse cx="35" cy="300" rx="24" ry="63" transform="rotate(-19 35 300)"/><ellipse cx="58" cy="320" rx="21" ry="54" transform="rotate(24 58 320)"/><ellipse cx="561" cy="344" rx="27" ry="73" transform="rotate(15 561 344)"/></g><g stroke="#8caf72" stroke-width="3"><path d="m42 351-13-89m28 106 9-58m484 106 15-91"/></g>
+<g transform="translate(49 213) rotate(-9 70 90)"><ellipse cx="79" cy="168" rx="53" ry="10" fill="#305d4e26"/><path d="M48 142v19m58-19v19" stroke="#2e5045" stroke-width="13" stroke-linecap="round"/><path d="M27 87 8 67m119 17 20-18" stroke="#f4aa6a" stroke-width="14" stroke-linecap="round"/><rect x="24" y="27" width="106" height="122" rx="46" fill="#f4aa6a"/><ellipse cx="77" cy="110" rx="40" ry="33" fill="#ffd5a1"/><circle cx="57" cy="80" r="5" fill="#294a41"/><circle cx="97" cy="80" r="5" fill="#294a41"/><path d="M66 98q12 14 24 0" fill="none" stroke="#294a41" stroke-width="4" stroke-linecap="round"/><path d="m37 38 8-28h61l13 28" fill="#597f58"/><path d="M43 27h67" stroke="#e4d791" stroke-width="9"/><path d="M20 43q58-17 117 0" stroke="#3e684c" stroke-width="15" stroke-linecap="round"/><path d="m76 117 5-9 5 9 10 2-7 6 2 10-10-4-9 4 2-10-8-6z" fill="#fff7d6"/></g>
+<g transform="translate(321 250) rotate(9 70 70)"><ellipse cx="76" cy="132" rx="44" ry="9" fill="#305d4e26"/><path d="M53 109v16m45-16v16" stroke="#2e5045" stroke-width="11" stroke-linecap="round"/><path d="m29 65-16-13m106 13 13-17" stroke="#81bdca" stroke-width="12" stroke-linecap="round"/><rect x="29" y="14" width="91" height="106" rx="42" fill="#81bdca"/><ellipse cx="75" cy="86" rx="34" ry="28" fill="#c4e6e8"/><circle cx="58" cy="60" r="4.5" fill="#294a41"/><circle cx="92" cy="60" r="4.5" fill="#294a41"/><path d="M65 75q10 12 20 0" fill="none" stroke="#294a41" stroke-width="4" stroke-linecap="round"/><path d="m48 23 2-26 22 13 21-15 8 29" fill="#f6cd64"/><path d="m76 93 4-8 4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6z" fill="#fff7d6"/></g>
+<g fill="#fff2ae"><path d="m220 148 6-13 6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10z"/><path d="m304 242 4-9 4 9 10 1-7 7 1 10-8-5-8 5 1-10-7-7z"/></g>
+<g fill="#f5d58d"><circle cx="198" cy="395" r="5"/><circle cx="499" cy="391" r="5"/></g><g fill="#f4b6a1"><circle cx="71" cy="407" r="7"/><circle cx="513" cy="280" r="5"/></g><path d="m268 113 8-9 8 9m-7 2 8-8 8 8" stroke="#6a9991" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>`}
+function restore(){
+ try{const raw=localStorage.getItem(KEY);if(!raw)return;const saved=JSON.parse(raw);
+ if(saved.version!==1||saved.signature!==signature||!Array.isArray(saved.stars)||saved.stars.length!==STUDENTS.length)return;
+ state={...blank(),...saved};state.stars=state.stars.map(n=>Number.isSafeInteger(n)&&n>=0?n:0);
+ state.drawn=Array.isArray(state.drawn)?[...new Set(state.drawn.filter(validStudent))]:[];
+ state.used=Array.isArray(state.used)?state.used.filter(id=>QUESTIONS.some(q=>q.id===id)):[];
+ if(state.category!=='all'&&(!CATEGORIES[state.category]||!QUESTIONS.some(q=>q.category===state.category)))state.category='all';
+ if(!validStudent(state.current))state.current=null;
+ if(state.round){const q=QUESTIONS.find(q=>q.id===state.round.questionId);if(!q||!validStudent(state.round.student)||(state.round.questionRevision||0)!==(q.revision||0))state.round=null;}
+ if(state.round){state.round.wrong=Array.isArray(state.round.wrong)?state.round.wrong.filter(n=>Number.isInteger(n)&&n>=0&&n<4):[];state.current=state.round.student;}
+ if(!['welcome','roster','round','final'].includes(state.view)||state.view==='round'&&!state.round)state.view='roster';
+ }catch{state=blank()}}
+function validStudent(i){return Number.isInteger(i)&&i>=0&&i<STUDENTS.length}
+const PREVIEW_MODE=new URLSearchParams(window.location.search).get('preview');
+function save(){if(PREVIEW_MODE)return;try{localStorage.setItem(KEY,JSON.stringify(state))}catch{$('#storageNotice').hidden=false}}
+function total(){return state.stars.reduce((a,b)=>a+b,0)}
+function participated(){return state.stars.filter(n=>n>0).length}
+function announce(t){$('#announcer').textContent='';setTimeout(()=>$('#announcer').textContent=t,30)}
+function toast(t){clearTimeout(toastTimer);$('#toast').textContent=t;$('#toast').hidden=false;toastTimer=setTimeout(()=>$('#toast').hidden=true,4000)}
+function footer(){return `<footer class="footer">${icon('star')}<span>كل محاولة خطوة جديدة… وكل بطل يستحق التشجيع</span></footer>`}
+function render(focus=false){
+ $('#pauseButton').hidden=!state.started||state.view==='welcome'||state.view==='final';
+ $('#soundButton').innerHTML=icon(state.sound?'sound':'mute');
+ $('#soundButton').setAttribute('aria-pressed',String(state.sound));
+ $('#soundButton').setAttribute('aria-label',state.sound?'كتم الأصوات':'تشغيل الأصوات');
+ $('#soundButton').title=state.sound?'كتم الأصوات':'تشغيل الأصوات';
+ const screens={welcome:welcome,roster:roster,round:roundView,final:finalView};
+ $('#main').innerHTML=`<section class="screen">${screens[state.view]()}${footer()}</section>`;
+ if(focus&&!PREVIEW_MODE){window.scrollTo({top:0,behavior:'instant'});const title=$('#main h1');if(title){title.setAttribute('tabindex','-1');title.focus({preventScroll:true})}}
+}
+function welcome(){return `<div class="welcome-grid"><div class="welcome-copy"><div class="eyebrow"><span class="dot"></span>مغامرة في لغتي • للصف الثاني</div><h1>مغامرة<br><span class="accent">أبطال الفصل</span></h1><p class="welcome-desc">نكتشف جمال لغتنا معًا!<br>نقرأ، نختار الكلمات، ونبني جملًا جميلة.</p><div class="welcome-actions"><button class="btn primary" data-action="start">${state.started?'متابعة المغامرة':'ابدأ المغامرة'}${icon('arrow')}</button><span class="pill">${arabic(STUDENTS.length)} بطلًا جاهزًا</span></div><div class="offline-note">${icon('shield')}تعمل دون إنترنت • النجوم محفوظة على جهازك</div>${state.started?`<p class="saved-note">نجوم فصلنا حتى الآن: ${arabic(total())} ★</p>`:''}</div><div class="art-wrap"><span class="sparkle" aria-hidden="true">✧</span>${landscape()}<div class="art-tag one"><span class="badge-circle">★</span>هنا تبدأ حكاية بطل!</div><div class="art-tag two"><span>🌱</span>نتعلّم خطوة… ونكبر نجمة</div></div></div><div class="journey-strip"><div class="journey-intro"><strong>أربع محطات في لغتي</strong><span>نقرأ، نفهم، ونعبّر</span></div>${Object.entries(CATEGORIES).map(([id,c],i)=>`<div class="journey-item"><div class="category-icon ${c.class}">${c.icon}</div><div><strong>${c.name}</strong><span>${['نعبّر بجمل جميلة','مفرد ومثنى وجمع','نختار الكلمة المناسبة','نفهم الكلمات ونربطها'][i]}</span></div></div>`).join('')}</div>`}
+function filters(){return `<div class="filters" aria-label="نوع التحديات"><button class="filter ${state.category==='all'?'active':''}" data-action="category" data-category="all" aria-pressed="${state.category==='all'}">✦ كل المحطات</button>${Object.entries(CATEGORIES).map(([id,c])=>`<button class="filter ${state.category===id?'active':''}" data-action="category" data-category="${id}" ${QUESTIONS.some(q=>q.category===id)?'':'disabled'} aria-pressed="${state.category===id}">${c.icon} ${c.short}</button>`).join('')}</div>`}
+function roster(){return `<div class="game-intro"><div><div class="eyebrow">✦ مغامرتنا في لغتي • الدورة ${arabic(state.cycle)}</div><h1>من بطل مغامرتنا اليوم؟</h1><p>اختاري بطاقة بطل، أو دعي المفاجأة تختار لنا!</p></div><div class="game-intro-left">${mascot(0,'mini-mascot')}<button class="btn lime" data-action="random" ${availableQuestions().length?'':'disabled'}>${icon('shuffle')}اختيار بطل عشوائي</button></div></div>${!QUESTIONS.length?'<div class="bank-empty-callout"><p>بنك الأسئلة فارغ. أضيفي سؤالًا لنبدأ المغامرة.</p><button class="btn secondary small" data-action="bank">فتح بنك الأسئلة</button></div>':''}<div class="stats"><span class="stat"><b>${arabic(STUDENTS.length)}</b> بطلًا في الفصل</span><span class="stat"><b>${arabic(participated())}</b> جمعوا النجوم</span><span class="stat"><b class="gold">${arabic(total())} ★</b> نجوم فصلنا</span></div>${filters()}<div class="section-heading"><div><h2>أبطالنا الصغار</h2><p>نقرأ ونتعلّم معًا، ولكل بطل فرصته.</p></div><label><span class="screen-reader">البحث عن اسم طالب</span><input class="search" id="studentSearch" type="search" placeholder="ابحثي عن اسم بطل…" autocomplete="off"></label></div><div class="students-grid" id="studentGrid">${studentCards('')}</div>`}
+function studentCards(query){return STUDENTS.map((name,i)=>({name,i})).filter(s=>s.name.includes(query)).map(({name,i})=>`<button class="student-card ${state.stars[i]?'done':''}" data-action="select" data-student="${i}" ${availableQuestions().length?'':'disabled'} aria-label="اختيار ${esc(name)}، النجوم: ${arabic(state.stars[i])}">${mascot(i)}<span><span class="student-name">${esc(name)}</span><span class="student-meta"><span class="star-count">★ ${arabic(state.stars[i])}</span>${state.drawn.includes(i)?'<span class="picked-dot"></span><span>اختير في هذه الدورة</span>':'<span>جاهز للمغامرة</span>'}</span></span></button>`).join('')||'<div class="empty">لم نجد الاسم. جرّبي كتابة جزء منه.</div>'}
+function getQuestion(){return QUESTIONS.find(q=>q.id===state.round?.questionId)}
+function roundView(){
+ const r=state.round,q=getQuestion();if(!q){state.view='roster';return roster()}
+ const c=CATEGORIES[q.category],name=STUDENTS[r.student];
+ return `<div class="round-layout"><div class="round-top"><div class="hero-chip">${mascot(r.student)}<div><small>بطل هذه المغامرة</small><strong>${esc(name)}</strong></div><span class="pill">★ ${arabic(state.stars[r.student])}</span></div><button class="back-btn" data-action="roster">الأبطال ${icon('arrow')}</button></div><div class="path-steps" aria-label="محطات المغامرة">${Object.entries(CATEGORIES).map(([id,cat],i)=>`${i?'<span class="path-line"></span>':''}<div class="path-stop ${q.category===id?'active':''}"><span class="stop-icon">${cat.icon}</span><span>${cat.short}</span></div>`).join('')}</div><div class="question-card"><div class="question-category ${c.class}">${c.icon} ${c.label} • ${esc(q.skill)}</div><h1>${esc(q.prompt)}</h1>${q.visual?`<div class="visual" dir="rtl">${esc(q.visual)}</div>`:''}${r.practice?'<div class="practice-note">إعادة للتدريب • نجمة هذه الجولة محفوظة</div>':''}<div class="options">${q.options.map((option,i)=>`<button class="answer ${r.solved?(i===q.answer?'correct':'disabled-other'):r.wrong.includes(i)?'wrong':''}" data-action="answer" data-answer="${i}" ${r.solved||r.wrong.includes(i)?'disabled':''}><span class="answer-letter">${r.solved&&i===q.answer?'✓':['أ','ب','ج','د'][i]}</span><span class="answer-text">${esc(option)}</span></button>`).join('')}</div>${r.solved?`<div class="result" role="status"><h2>أحسنت يا بطل! ${r.practice?'🌿':'⭐'}</h2><p>${r.practice?'تدريب رائع! نجمتك السابقة محفوظة.':'إجابة رائعة! أضفنا نجمة إلى رصيدك.'}</p><p><strong>الإجابة الصحيحة: <bdi>${esc(q.options[q.answer])}</bdi></strong></p><p>${esc(q.explanation)}</p></div>`:`<div class="feedback" role="status">${r.wrong.length?'محاولة جميلة! فكّر قليلًا وجرّب إجابة أخرى.':'خذ وقتك… أنت تستطيع!'}</div>`}</div><div class="round-actions">${r.solved?`<button class="btn primary" data-action="random">${icon('shuffle')}البطل التالي</button><button class="btn secondary" data-action="newChallenge">تحدٍّ آخر للبطل ${icon('star')}</button>`:`<button class="btn secondary small" data-action="skip">تحدٍّ مختلف ${icon('refresh')}</button>`}<button class="btn secondary ${r.solved?'':'small'}" data-action="roster">اختيار من الأسماء</button></div><p class="round-help">${r.solved?'كل نجمة تحكي محاولة جميلة. لنشجّع بطلنا!':'لا يوجد مؤقّت أو خسارة. نفكّر ونتعلّم معًا.'}</p></div>`;
+}
+function finalView(){return `<div class="final-intro"><span class="trophy" aria-hidden="true">🏆</span><div class="eyebrow" style="justify-content:center">يا له من فصل رائع!</div><h1>أبطال الفصل</h1><p>صفّقوا لأنفسكم… تعلّمنا، وحاولنا، وأبدعنا معًا!</p><div class="final-stats"><span class="pill">★ ${arabic(total())} نجوم جمعناها معًا</span><span class="pill">${arabic(participated())} أبطال جمعوا النجوم</span></div></div><div class="students-grid">${STUDENTS.map((name,i)=>`<div class="award-card">${mascot(i)}<div class="award-info"><div class="award-name">${esc(name)}</div><div class="award-stars">${state.stars[i]?`<span aria-hidden="true">${'★'.repeat(Math.min(5,state.stars[i]))}</span><strong>${arabic(state.stars[i])} نجوم</strong>`:`<span class="award-zero">${arabic(0)} نجوم • مغامرتك القادمة تنتظرك!</span>`}</div></div></div>`).join('')}</div><div class="final-actions"><button class="btn primary" data-action="continue">متابعة المغامرة ${icon('arrow')}</button><button class="btn secondary" data-action="reset">لعبة جديدة ${icon('refresh')}</button></div>`}
+function randomInt(n){if(n<=1)return 0;try{const a=new Uint32Array(1),max=Math.floor(4294967296/n)*n;do{crypto.getRandomValues(a)}while(a[0]>=max);return a[0]%n}catch{return Math.floor(Math.random()*n)}}
+function nextQuestion(){let pool=availableQuestions();if(!pool.length)return null;let unseen=pool.filter(q=>!state.used.includes(q.id));if(!unseen.length){const ids=new Set(pool.map(q=>q.id));state.used=state.used.filter(id=>!ids.has(id));unseen=pool.filter(q=>q.id!==state.round?.questionId);if(!unseen.length)unseen=pool}const q=unseen[randomInt(unseen.length)];state.used.push(q.id);return q}
+function selectStudent(i){if(!validStudent(i))return;const q=nextQuestion();if(!q){noQuestions();return}state.started=true;state.current=i;if(!state.drawn.includes(i))state.drawn.push(i);state.round={student:i,questionId:q.id,questionRevision:q.revision||0,wrong:[],solved:false,awarded:false,practice:false};state.view='round';save();render(true);announce('بطل المغامرة: '+STUDENTS[i]);playTone('pick')}
+function randomStudent(){if(!availableQuestions().length){noQuestions();return}let pool=STUDENTS.map((_,i)=>i).filter(i=>!state.drawn.includes(i));if(!pool.length){state.drawn=[];state.cycle++;pool=STUDENTS.map((_,i)=>i).filter(i=>i!==state.current||STUDENTS.length===1);toast('اختير جميع الأبطال! نبدأ دورة جديدة.')}selectStudent(pool[randomInt(pool.length)])}
+function answer(i){const r=state.round,q=getQuestion();if(paused||modal||!r||r.solved||r.wrong.includes(i)||!q)return;if(i===q.answer){r.solved=true;if(!r.awarded){state.stars[r.student]++;r.awarded=true}save();render();celebrate();playTone('win');announce('أحسنت! الإجابة الصحيحة: '+q.options[q.answer]);requestAnimationFrame(()=>{$('.result')?.scrollIntoView({block:'nearest',behavior:'smooth'});$('.round-actions .btn')?.focus({preventScroll:true})})}else{r.wrong.push(i);save();render();playTone('try');announce('محاولة جميلة! جرّب مرة أخرى.');requestAnimationFrame(()=>$('.answer:not(:disabled)')?.focus({preventScroll:true}))}}
+function newChallenge(){if(!validStudent(state.current))return;const q=nextQuestion();if(!q){noQuestions();return}state.round={student:state.current,questionId:q.id,questionRevision:q.revision||0,wrong:[],solved:false,awarded:false,practice:false};state.view='round';save();render(true)}
+function replay(){if(!state.round)return;state.round.solved=false;state.round.wrong=[];state.round.practice=!!state.round.awarded;state.view='round';save();render(true)}
+function openOverlay(kind,html){if(!modal)lastFocus=document.activeElement;modal=kind;$('#overlayRoot').innerHTML=html;$('#main').inert=true;$('.topbar').inert=true;document.body.style.overflow='hidden';if(!PREVIEW_MODE)requestAnimationFrame(()=>$('#overlayRoot button')?.focus())}
+function closeOverlay(){modal=null;$('#overlayRoot').innerHTML='';$('#main').inert=false;$('.topbar').inert=false;document.body.style.overflow='';if(lastFocus?.isConnected)lastFocus.focus();else $('[data-action="teacher"]')?.focus();lastFocus=null}
+function teacher(){openOverlay('teacher',`<div class="overlay drawer-overlay" data-action="backdrop"><aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="teacherTitle"><div class="drawer-head"><h2 id="teacherTitle">لوحة المعلمة</h2><button class="icon-btn" data-action="close" aria-label="إغلاق لوحة المعلمة">${icon('close')}</button></div><p class="drawer-desc">كل أبطال الفصل ونجومهم في مكان واحد.</p><div class="teacher-controls"><button class="btn primary" data-action="${state.started?'pause':'start'}">${icon(state.started?'pause':'play')}${state.started?'إيقاف مؤقت':'ابدئي اللعبة'}</button><button class="btn secondary" data-action="random">${icon('shuffle')}بطل عشوائي</button><button class="btn secondary" data-action="replay" ${state.round?'':'disabled'}>${icon('refresh')}إعادة الجولة</button><button class="btn secondary" data-action="roster">اختيار بطل يدويًا</button><button class="btn secondary" data-action="finish">${icon('flag')}إنهاء المغامرة</button><button class="btn danger" data-action="reset">تصفير النجوم</button></div><button type="button" class="btn bank-entry" data-action="bank"><span>بنك الأسئلة<br><small>عرض وإضافة وتعديل وحذف</small></span><span class="pill">${arabic(QUESTIONS.length)} سؤالًا</span></button><h3 class="teacher-section">المشاركون والنجوم</h3><div class="teacher-summary"><span>${arabic(STUDENTS.length)} طالبًا</span><strong>★ ${arabic(total())} نجوم</strong></div><div class="teacher-roster">${STUDENTS.map((name,i)=>`<button class="teacher-row ${i===state.current?'current':''}" data-action="select" data-student="${i}"><span class="row-name">${esc(name)}<span class="row-state">${state.stars[i]?'أكمل تحدّيًا بنجاح':state.drawn.includes(i)?'اختير للمشاركة':'بانتظار المشاركة'}${i===state.current?' • البطل الحالي':''}</span></span><span class="star-count">★ ${arabic(state.stars[i])}</span></button>`).join('')}</div><p class="teacher-note">الاختيار العشوائي يعطي كل طالب دورًا قبل بدء دورة جديدة. يمكنك اختيار أي طالب يدويًا في أي وقت.<br>كل تحدٍّ ناجح يمنح نجمة واحدة. إعادة الجولة نفسها للتدريب لا تضاعف النجمة.<br>يُحفظ التقدم في هذا المتصفح على هذا الجهاز. لا تُرسل الأسماء أو النتائج إلى الإنترنت.</p></aside></div>`)}
+function pause(){if(modal)closeOverlay();paused=true;openOverlay('pause',`<div class="overlay"><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="pauseTitle"><span class="dialog-illustration" aria-hidden="true">🌿</span><h2 id="pauseTitle">استراحة صغيرة</h2><p>مغامرتنا تنتظركم.<br>خذوا نفسًا، ثم نكمل المرح!</p><div class="dialog-actions"><button class="btn primary" data-action="resume">نكمل المغامرة ${icon('play')}</button></div></section></div>`)}
+function confirmReset(){if(modal)closeOverlay();openOverlay('reset',`<div class="overlay"><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="resetTitle"><span class="dialog-illustration" aria-hidden="true">🌱</span><h2 id="resetTitle">نبدأ مغامرة جديدة؟</h2><p>ستعود نجوم جميع الطلاب إلى الصفر.<br>تبقى كل الأسماء جاهزة للعب.</p><div class="dialog-actions"><button class="btn secondary" data-action="close">الاحتفاظ بالنجوم</button><button class="btn primary" data-action="confirmReset">نعم، لعبة جديدة</button></div></section></div>`)}
+function celebrate(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const colors=['#e6be4a','#a8cf69','#f3a47c','#87c8d6','#d6a4d4'];$('#confetti').innerHTML=Array.from({length:48},(_,i)=>`<i class="confetti" style="left:${Math.random()*100}%;background:${colors[i%5]};--duration:${2.1+Math.random()*1.5}s;--delay:${Math.random()*.5}s;--drift:${Math.random()*240-120}px;transform:rotate(${i*37}deg)"></i>`).join('');setTimeout(()=>$('#confetti').replaceChildren(),4300)}
+function playTone(type){if(!state.sound)return;try{audioContext??=new(window.AudioContext||window.webkitAudioContext)();audioContext.resume();const notes=type==='win'?[523,659,784,1047]:type==='pick'?[523,659]:[440,494];notes.forEach((f,i)=>{const o=audioContext.createOscillator(),g=audioContext.createGain(),t=audioContext.currentTime+i*.13;o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.08,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+.23);o.connect(g);g.connect(audioContext.destination);o.start(t);o.stop(t+.25)})}catch{toast('الأصوات غير متاحة في هذا المتصفح. يمكن متابعة اللعب.')}}
+async function fullscreen(){try{if(document.fullscreenElement){await document.exitFullscreen()}else{await document.documentElement.requestFullscreen()}}catch{toast('يمكن تكبير نافذة المتصفح لعرض اللعبة على الشاشة.')}}
+function handle(action,button){
+ if(handleBankAction(action,button))return;
+ if(action==='close'){if(modal==='pause')paused=false;closeOverlay();return}
+ if(action==='resume'){paused=false;closeOverlay();return}
+ if(action==='teacher'){teacher();return}
+ if(action==='pause'){pause();return}
+ if(action==='reset'){confirmReset();return}
+ if(paused)return;
+ if(action==='answer'){answer(Number(button.dataset.answer));return}
+ if(action==='sound'){state.sound=!state.sound;save();render();if(state.sound)playTone('pick');return}
+ if(action==='fullscreen'){fullscreen();return}
+ if(modal)closeOverlay();
+ switch(action){
+ case 'start':state.started=true;state.view=state.round?'round':'roster';save();render(true);break;
+ case 'roster':state.started=true;state.view='roster';save();render(true);break;
+ case 'continue':state.started=true;state.view=state.round?'round':'roster';save();render(true);break;
+ case 'random':randomStudent();break;
+ case 'select':selectStudent(Number(button.dataset.student));break;
+ case 'category':state.category=button.dataset.category;save();render();break;
+ case 'newChallenge':case 'skip':newChallenge();break;
+ case 'replay':replay();break;
+ case 'finish':state.view='final';save();render(true);celebrate();playTone('win');break;
+ case 'confirmReset':{const sound=state.sound;state=blank();state.sound=sound;state.started=true;state.view='roster';paused=false;save();render(true);toast('مغامرة جديدة! كل الأبطال جاهزون.');break}
+ }
+}
+const BANK_KEY='garage-studio-demo-class-heroes-questions-v1';
+const CURRICULUM_SKILLS={styles:['الاستثناء','التفضيل','الدعاء','التعجب','التوكيد بكل'],forms:['المفرد والمثنى والجمع','التذكير والتأنيث'],reference:['أسماء الإشارة','الضمائر'],words:['الترادف','التضاد','حروف العطف']};
+function skillOptions(category,selected=''){return (CURRICULUM_SKILLS[category]||[]).map(skill=>`<option value="${esc(skill)}" ${skill===selected?'selected':''}>${esc(skill)}</option>`).join('')}
+let bankQuery='',bankCategory='all',editingId=null,editorBaseline='',editorExit='bank',pendingDeletion=null;
+const LETTERS=['أ','ب','ج','د'];
+function validBankQuestion(q){return q&&typeof q.id==='string'&&/^[a-zA-Z0-9_-]{1,90}$/.test(q.id)&&Object.hasOwn(CATEGORIES,q.category)&&typeof q.skill==='string'&&CURRICULUM_SKILLS[q.category].includes(q.skill)&&typeof q.prompt==='string'&&q.prompt.trim()&&(!q.visual||typeof q.visual==='string')&&Array.isArray(q.options)&&q.options.length===4&&q.options.every(o=>typeof o==='string'&&o.trim())&&new Set(q.options.map(o=>o.trim().normalize('NFC'))).size===4&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&typeof q.explanation==='string'&&(q.revision===undefined||Number.isSafeInteger(q.revision)&&q.revision>=0)}
+function restoreQuestionBank(){
+ try{const raw=localStorage.getItem(BANK_KEY);if(raw===null)return;const data=JSON.parse(raw);
+  if(data.version!==1||!Array.isArray(data.questions)||!data.questions.every(validBankQuestion)||new Set(data.questions.map(q=>q.id)).size!==data.questions.length)throw new Error('invalid bank');
+  window.QUESTIONS=data.questions;
+ }catch{$('#storageNotice').textContent='تعذّر قراءة بنك الأسئلة المحفوظ. تظهر الأسئلة الأصلية الآن، والنجوم محفوظة بصورة مستقلة.';$('#storageNotice').hidden=false}
+}
+function availableQuestions(){return QUESTIONS.filter(q=>state.category==='all'||q.category===state.category)}
+function noQuestions(){toast(QUESTIONS.length?'لا توجد أسئلة في هذه المحطة. اختاري محطة أخرى.':'بنك الأسئلة فارغ. أضيفي سؤالًا من لوحة المعلمة أولًا.')}
+function bankFold(text){return String(text).normalize('NFC').replace(/[\u064B-\u065F\u0670\u0640]/g,'').toLocaleLowerCase('ar')}
+function bankRows(){
+ const query=bankFold(bankQuery.trim());
+ const found=QUESTIONS.filter(q=>(bankCategory==='all'||q.category===bankCategory)&&(!query||bankFold([q.prompt,q.visual||'',q.skill,...q.options].join(' ')).includes(query)));
+ $('#bankSummary').textContent=`عرض ${arabic(found.length)} من ${arabic(QUESTIONS.length)} سؤالًا`;
+ $('#bankList').innerHTML=found.map(q=>`<article class="bank-question" data-question-id="${esc(q.id)}"><div class="bank-card-top"><span class="question-category ${CATEGORIES[q.category].class}">${CATEGORIES[q.category].name} • ${esc(q.skill)}</span><span class="bank-number">السؤال ${arabic(QUESTIONS.indexOf(q)+1)}</span></div><h3>${esc(q.prompt)}</h3>${q.visual?`<p class="bank-visual">${esc(q.visual)}</p>`:''}<details class="bank-details"><summary>عرض الخيارات والإجابة</summary><ul class="bank-options">${q.options.map((o,i)=>`<li class="bank-option ${i===q.answer?'correct':''}">${LETTERS[i]} — ${esc(o)}${i===q.answer?'<small>✓ الإجابة الصحيحة</small>':''}</li>`).join('')}</ul>${q.explanation?`<p class="bank-explanation"><strong>الشرح:</strong> ${esc(q.explanation)}</p>`:''}</details><div class="bank-card-actions"><button type="button" class="btn secondary small" data-action="bankEdit" data-id="${esc(q.id)}" aria-label="تعديل السؤال ${arabic(QUESTIONS.indexOf(q)+1)}">تعديل</button><button type="button" class="btn danger small" data-action="bankDelete" data-id="${esc(q.id)}" aria-label="حذف السؤال ${arabic(QUESTIONS.indexOf(q)+1)}">حذف</button></div></article>`).join('')||`<div class="bank-empty"><h3>${QUESTIONS.length?'لا توجد أسئلة مطابقة':'لنكتب أول سؤال!'}</h3><p>${QUESTIONS.length?'جرّبي كلمة أخرى أو اختاري كل المحطات.':'اضغطي «إضافة سؤال» لتجهيز تحدٍّ جديد لأبطال الفصل.'}</p></div>`;
+}
+function showBank(highlightId=null){
+ openOverlay('bank',`<div class="overlay bank-overlay"><section class="bank-panel" role="dialog" aria-modal="true" aria-labelledby="bankTitle"><div class="bank-header"><div><div class="eyebrow">لوحة المعلمة • مادة لغتي</div><h2 id="bankTitle">بنك أسئلة لغتي</h2><p>أسئلة المنهج المحدد، مع خياراتها وإجاباتها وشروحها.</p></div><div class="bank-actions"><button type="button" class="btn lime" data-action="bankAdd">+ إضافة سؤال</button><button type="button" class="icon-btn" data-action="bankClose" aria-label="إغلاق بنك الأسئلة">${icon('close')}</button></div></div><div class="bank-toolbar"><label for="bankSearch">البحث في الأسئلة<input id="bankSearch" type="search" value="${esc(bankQuery)}" placeholder="اكتبي كلمة من السؤال أو المهارة…" autocomplete="off"></label><label for="bankCategory">المحطة<select id="bankCategory"><option value="all">كل المحطات</option>${Object.entries(CATEGORIES).map(([id,c])=>`<option value="${id}" ${bankCategory===id?'selected':''}>${c.name}</option>`).join('')}</select></label></div><p class="bank-summary" id="bankSummary" aria-live="polite"></p><div class="bank-list" id="bankList"></div><div class="bank-footer"><p>تُحفظ التعديلات في هذا المتصفح على هذا الجهاز، وتبقى عند بدء لعبة جديدة.</p><button type="button" class="btn secondary small" data-action="bankBack">الرجوع إلى لوحة المعلمة</button></div></section></div>`);
+ bankRows();
+ if(highlightId)requestAnimationFrame(()=>$('#bankList')?.querySelector(`[data-question-id="${CSS.escape(highlightId)}"]`)?.scrollIntoView({block:'center'}));
+}
+function questionFormValue(){const f=$('#questionForm');return{category:f.elements.category.value,skill:f.elements.skill.value.trim(),prompt:f.elements.prompt.value.trim(),visual:f.elements.visual.value.trim(),options:LETTERS.map((_,i)=>f.elements['option'+i].value.trim()),answer:f.querySelector('input[name="correct"]:checked')?.value??'',explanation:f.elements.explanation.value.trim()}}
+function showQuestionEditor(id=null){
+ const q=id?QUESTIONS.find(x=>x.id===id):null;if(id&&!q){showBank();return}
+ editingId=id;const d=q||{category:bankCategory==='all'?'styles':bankCategory,skill:'',prompt:'',visual:'',options:['','','',''],answer:null,explanation:''};
+ openOverlay('editor',`<div class="overlay bank-overlay"><section class="bank-panel question-editor" role="dialog" aria-modal="true" aria-labelledby="editorTitle"><div class="bank-header"><div><div class="eyebrow">بنك أسئلة لغتي</div><h2 id="editorTitle">${q?'تعديل السؤال':'إضافة سؤال جديد'}</h2><p>اختاري مهارة من منهج لغتي، ثم اكتبي سؤالًا عنها.</p></div><button type="button" class="icon-btn" data-action="editorClose" aria-label="إغلاق محرر السؤال">${icon('close')}</button></div>${state.round?.questionId===id?'<p class="editor-note">هذا هو السؤال الجاري. عند حفظ التعديل تنتهي جولته، وتبقى نجوم الطالب محفوظة.</p>':''}<div class="question-errors" id="questionErrors" role="alert" tabindex="-1" hidden></div><form id="questionForm" novalidate><div class="editor-grid"><div class="editor-field"><label for="qCategory">المحطة</label><select id="qCategory" name="category">${Object.entries(CATEGORIES).map(([key,c])=>`<option value="${key}" ${d.category===key?'selected':''}>${c.name}</option>`).join('')}</select></div><div class="editor-field"><label for="qSkill">المهارة من المنهج</label><select id="qSkill" name="skill">${skillOptions(d.category,d.skill)}</select></div><div class="editor-field full"><label for="qPrompt">نص السؤال</label><textarea id="qPrompt" name="prompt" maxlength="220" rows="2" placeholder="مثل: اختر اسم الإشارة المناسب.">${esc(d.prompt)}</textarea></div><div class="editor-field full"><label for="qVisual">الجملة أو النص المرافق <small>اختياري</small></label><textarea id="qVisual" name="visual" maxlength="220" rows="2" placeholder="مثل: … كتاب مفيد.">${esc(d.visual||'')}</textarea></div><fieldset class="editor-options"><legend>الخيارات والإجابة الصحيحة</legend><p>اكتبي أربعة خيارات مختلفة، ثم اختاري الدائرة بجانب الإجابة الصحيحة.</p>${d.options.map((o,i)=>`<div class="editor-option"><label class="correct-choice"><input type="radio" name="correct" value="${i}" ${d.answer===i?'checked':''} aria-label="الخيار ${LETTERS[i]} هو الإجابة الصحيحة"><span>${LETTERS[i]}</span></label><label class="screen-reader" for="qOption${i}">نص الخيار ${LETTERS[i]}</label><input id="qOption${i}" name="option${i}" type="text" maxlength="120" value="${esc(o)}" placeholder="نص الخيار ${LETTERS[i]}" autocomplete="off"></div>`).join('')}</fieldset><div class="editor-field full"><label for="qExplanation">شرح الإجابة <small>اختياري</small></label><textarea id="qExplanation" name="explanation" maxlength="300" rows="2" placeholder="شرح بسيط يظهر للطالب بعد الإجابة الصحيحة.">${esc(d.explanation||'')}</textarea></div></div><div class="editor-footer"><button type="submit" class="btn primary" data-action="questionSave">${icon('check')}حفظ السؤال</button><button type="button" class="btn secondary" data-action="editorBack">إلغاء والرجوع</button></div></form><div class="discard-notice" id="discardNotice" hidden><p>هناك تغييرات لم تُحفظ. هل تريدين تجاهلها؟</p><div class="discard-actions"><button type="button" class="btn secondary small" data-action="editorKeep">العودة للتعديل</button><button type="button" class="btn danger small" data-action="editorDiscard">تجاهل التغييرات</button></div></div></section></div>`);
+ editorBaseline=JSON.stringify(questionFormValue());
+ requestAnimationFrame(()=>$('#qPrompt')?.focus());
+}
+function questionErrors(messages){$('#questionErrors').innerHTML='<strong>لنراجع السؤال معًا:</strong><ul>'+messages.map(m=>'<li>'+esc(m)+'</li>').join('')+'</ul>';$('#questionErrors').hidden=false;$('#questionErrors').focus();$('#questionErrors').scrollIntoView({block:'nearest'})}
+function requestEditorExit(destination='bank'){
+ if(JSON.stringify(questionFormValue())===editorBaseline){if(destination==='close')closeOverlay();else showBank();return}
+ editorExit=destination;$('#discardNotice').hidden=false;$('#discardNotice').scrollIntoView({block:'nearest'});$('#discardNotice [data-action="editorKeep"]').focus();
+}
+function commitQuestionBank(next,changedId){
+ try{localStorage.setItem(BANK_KEY,JSON.stringify({version:1,questions:next}))}catch{return false}
+ window.QUESTIONS=next;
+ state.used=state.used.filter(id=>id!==changedId&&QUESTIONS.some(q=>q.id===id));
+ if(state.category!=='all'&&!QUESTIONS.some(q=>q.category===state.category))state.category='all';
+ if(state.round?.questionId===changedId){state.round=null;if(state.view==='round')state.view='roster'}
+ save();render();return true;
+}
+function saveQuestion(){
+ const d=questionFormValue(),errors=[];
+ if(!Object.hasOwn(CATEGORIES,d.category))errors.push('اختاري محطة للسؤال.');
+ if(!CURRICULUM_SKILLS[d.category]?.includes(d.skill))errors.push('اختاري مهارة من منهج لغتي المحدد.');
+ if(!d.prompt)errors.push('اكتبي نص السؤال.');
+ if(d.options.some(o=>!o))errors.push('اكتبي الخيارات الأربعة كاملة.');
+ if(new Set(d.options.map(o=>o.normalize('NFC').replace(/\s+/g,' '))).size!==4)errors.push('اجعلي الخيارات الأربعة مختلفة.');
+ if(d.answer==='')errors.push('حدّدي الإجابة الصحيحة باختيار الدائرة بجانبها.');
+ if(d.skill.length>60||d.prompt.length>220||d.visual.length>220||d.options.some(o=>o.length>120)||d.explanation.length>300)errors.push('اختصري النصوص لتناسب مساحة السؤال.');
+ if(errors.length){questionErrors(errors);return}
+ const previous=editingId?QUESTIONS.find(q=>q.id===editingId):null;
+ if(editingId&&!previous){questionErrors(['لم يعد هذا السؤال موجودًا. ارجعي إلى بنك الأسئلة.']);return}
+ const id=editingId||'custom-'+(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2));
+ const q={id,category:d.category,skill:d.skill,prompt:d.prompt,...(d.visual?{visual:d.visual}:{}),options:d.options,answer:Number(d.answer),explanation:d.explanation,revision:(previous?.revision||0)+1};
+ const next=previous?QUESTIONS.map(old=>old.id===id?q:old):[...QUESTIONS,q];
+ const wasCurrent=state.round?.questionId===id;
+ if(!commitQuestionBank(next,id)){questionErrors(['تعذّر حفظ السؤال على هذا الجهاز. بقيت كتابتك هنا؛ حاولي الحفظ مرة أخرى.']);return}
+ bankQuery='';bankCategory='all';showBank(id);toast(wasCurrent?'تم حفظ السؤال. انتهت جولته الحالية والنجوم محفوظة.':previous?'تم حفظ تعديل السؤال.':'أُضيف السؤال وأصبح جاهزًا للعب.');
+}
+function confirmQuestionDelete(id){
+ const q=QUESTIONS.find(x=>x.id===id);if(!q)return;pendingDeletion=id;
+ openOverlay('deleteQuestion',`<div class="overlay"><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="deleteQuestionTitle"><span class="dialog-illustration" aria-hidden="true">📝</span><h2 id="deleteQuestionTitle">حذف هذا السؤال؟</h2><p class="delete-question-preview">${esc(q.prompt)}</p><p>لن يظهر في الجولات القادمة. تبقى النجوم التي جمعها الطلاب محفوظة.${state.round?.questionId===id?'<br>ستنتهي جولته الحالية.':''}${QUESTIONS.length===1?'<br>هذا آخر سؤال. ستحتاجين إلى إضافة سؤال جديد للعب.':''}</p><div id="deleteError" class="question-errors" role="alert" hidden></div><div class="dialog-actions"><button type="button" class="btn secondary" data-action="bankDeleteCancel">الاحتفاظ بالسؤال</button><button type="button" class="btn danger" data-action="bankDeleteConfirm">نعم، حذف السؤال</button></div></section></div>`);
+}
+function deleteQuestion(){
+ const id=pendingDeletion;if(!id)return;
+ if(!commitQuestionBank(QUESTIONS.filter(q=>q.id!==id),id)){$('#deleteError').textContent='تعذّر حفظ الحذف. السؤال ما زال محفوظًا؛ حاولي مرة أخرى.';$('#deleteError').hidden=false;return}
+ pendingDeletion=null;showBank();toast('حُذف السؤال، وبقيت النجوم محفوظة.');
+}
+function handleBankAction(action,button){
+ switch(action){
+ case 'bank':bankQuery='';bankCategory='all';showBank();return true;
+ case 'bankBack':teacher();return true;
+ case 'bankClose':closeOverlay();return true;
+ case 'bankAdd':showQuestionEditor();return true;
+ case 'bankEdit':showQuestionEditor(button.dataset.id);return true;
+ case 'bankDelete':confirmQuestionDelete(button.dataset.id);return true;
+ case 'bankDeleteCancel':pendingDeletion=null;showBank();return true;
+ case 'bankDeleteConfirm':deleteQuestion();return true;
+ case 'questionSave':return true;
+ case 'editorBack':requestEditorExit();return true;
+ case 'editorClose':requestEditorExit('close');return true;
+ case 'editorKeep':$('#discardNotice').hidden=true;$('#qPrompt').focus();return true;
+ case 'editorDiscard':if(editorExit==='close')closeOverlay();else showBank();return true;
+ default:return false;
+ }
+}
+document.addEventListener('submit',e=>{if(e.target.id==='questionForm'){e.preventDefault();saveQuestion()}});
+document.addEventListener('input',e=>{if(e.target.id==='bankSearch'){bankQuery=e.target.value;bankRows()}});
+document.addEventListener('change',e=>{if(e.target.id==='bankCategory'){bankCategory=e.target.value;bankRows()}if(e.target.id==='qCategory'){$('#qSkill').innerHTML=skillOptions(e.target.value,$('#qSkill').value)}});
+
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b||b.disabled)return;if(b.dataset.action==='backdrop'){if(e.target===b&&modal==='teacher')closeOverlay();return}handle(b.dataset.action,b)});
+document.addEventListener('input',e=>{if(e.target.id==='studentSearch')$('#studentGrid').innerHTML=studentCards(e.target.value.trim())});
+document.addEventListener('keydown',e=>{if(!modal)return;if(e.key==='Escape'){e.preventDefault();if(modal==='editor'){requestEditorExit('close');return}if(modal==='deleteQuestion'){pendingDeletion=null;showBank();return}if(modal==='pause')paused=false;closeOverlay();return}if(e.key==='Tab'){const focusables=[...$('#overlayRoot').querySelectorAll('button:not(:disabled),input:not(:disabled),textarea:not(:disabled),select:not(:disabled),summary,[tabindex="0"]')].filter(el=>el.getClientRects().length&&!el.closest('[hidden]'));const first=focusables[0],last=focusables.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}}});
+document.addEventListener('fullscreenchange',()=>{$('#fullscreenButton').setAttribute('aria-label',document.fullscreenElement?'الخروج من ملء الشاشة':'ملء الشاشة');$('#fullscreenButton').title=document.fullscreenElement?'الخروج من ملء الشاشة':'ملء الشاشة'});
+$('#brandLogo').innerHTML=icon('star');$('#teacherIcon').innerHTML=icon('teacher');$('#pauseButton').innerHTML=icon('pause');$('#fullscreenButton').innerHTML=icon('full');
+if(PREVIEW_MODE==='welcome'){
+ state=blank();
+ render();
+}else if(PREVIEW_MODE==='roster'){
+ state={...blank(),started:true,view:'roster',cycle:1,stars:STUDENTS.map((_,i)=>i===0?3:i===1?2:i===3?1:i===4?2:0),drawn:[0,1,3,4]};
+ render();
+}else if(PREVIEW_MODE==='question'){
+ state={...blank(),started:true,current:0,view:'round',drawn:[0],stars:STUDENTS.map((_,i)=>i===0?1:0),used:['style-01'],round:{student:0,questionId:'style-01',questionRevision:0,wrong:[],solved:false,awarded:false,practice:false}};
+ render();
+}else if(PREVIEW_MODE==='teacher'){
+ state={...blank(),started:true,current:0,view:'roster',cycle:1,stars:STUDENTS.map((_,i)=>i===0?3:i===1?2:i===3?1:0),drawn:[0,1,3]};
+ render();
+ teacher();
+}else{
+ restoreQuestionBank();restore();render();
+}
+</script>
+</body>
+</html>
