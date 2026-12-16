@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import type { ClientLogoEntry, HomepageCopy, Language } from '../content/homepageContent';
 import type { ClientWorkShowcase, ProjectGalleryItem } from '../content/sitePagesContent';
+import { withBasePath } from '../utils/assetPath';
 
 interface ClientWorkModalProps {
   clients: ClientLogoEntry[];
@@ -36,7 +37,7 @@ function ArtworkPlate({
       className={`group relative block w-full overflow-hidden rounded-[8px] bg-[#E8E7E1] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1C1C1B] cursor-pointer ${aspectClass} ${className}`}
     >
       <img
-        src={item.imageSrc}
+        src={withBasePath(item.imageSrc)}
         alt={item.imageAlt}
         loading="lazy"
         referrerPolicy="no-referrer"
@@ -47,10 +48,16 @@ function ArtworkPlate({
 }
 
 function CalimeraWordmarkMask({ colorClass }: { colorClass: string }) {
+  const maskUrl = `url("${withBasePath('/assets/calimera/wordmark-alpha.png')}")`;
+
   return (
     <span
       aria-hidden="true"
-      className={`block aspect-[3348/626] w-[54%] max-w-[180px] [mask-image:url(/assets/calimera/wordmark-alpha.png)] [mask-size:contain] [mask-repeat:no-repeat] [mask-position:center] transition-transform duration-300 ease-out group-hover:scale-[1.03] ${colorClass}`}
+      style={{
+        maskImage: maskUrl,
+        WebkitMaskImage: maskUrl,
+      }}
+      className={`block aspect-[3348/626] w-[54%] max-w-[180px] [mask-size:contain] [mask-repeat:no-repeat] [mask-position:center] [-webkit-mask-size:contain] [-webkit-mask-repeat:no-repeat] [-webkit-mask-position:center] transition-transform duration-300 ease-out group-hover:scale-[1.03] ${colorClass}`}
     />
   );
 }
@@ -326,6 +333,324 @@ function SpatialIdentityExhibition({
   );
 }
 
+const MATT_STUDIO_PREVIEW_COPY = {
+  en: {
+    city: 'JEDDAH',
+    heading: 'Every tattoo has a story. Let’s start with yours.',
+    intro:
+      'Every piece begins with a personal conversation—built on trust, comfort, and safety, especially for your first tattoo.',
+    q1: 'What would you like to get?',
+    sampleIdea: 'Fine-line floral stem along the inner forearm with subtle shading.',
+    q2: 'Size',
+    sizes: ['Small', 'Medium', 'Large'] as const,
+    q3: 'Style / Color',
+    styles: ['Black & Grey', 'Colored'] as const,
+    q4: 'Reference Image',
+    optional: 'Optional',
+    attachLabel: 'Attach reference image',
+    q5: 'Placement',
+    samplePlacement: 'Inner left forearm',
+    submitLabel: 'Send Inquiry',
+    readyNote: 'Your message is ready in WhatsApp. Tap send there.',
+    openWa: 'Open WhatsApp',
+    waGreeting: "Hello Matt, I'd like to share a tattoo inquiry:",
+    waIdeaLabel: 'Idea',
+    waSizeLabel: 'Size',
+    waStyleLabel: 'Style / Color',
+    waPlacementLabel: 'Placement',
+  },
+  fil: {
+    city: 'JEDDAH',
+    heading: 'Bawat tattoo ay may kwento. Simulan natin sa iyo.',
+    intro:
+      'Bawat tattoo ay nagsisimula sa maayos at personal na usapan—nakatuon sa tiwala, ginhawa, at kaligtasan, lalo na kung una mo ito.',
+    q1: 'Ano ang gusto mong ipatattoo?',
+    sampleIdea: 'Fine-line floral stem sa loob ng braso na may banayad na shading.',
+    q2: 'Laki',
+    sizes: ['Maliit', 'Katamtaman', 'Malaki'] as const,
+    q3: 'Estilo / Kulay',
+    styles: ['Black & Grey', 'May Kulay'] as const,
+    q4: 'Reference Image',
+    optional: 'Opsyonal',
+    attachLabel: 'Magdagdag ng reference image',
+    q5: 'Placement',
+    samplePlacement: 'Inner left forearm',
+    submitLabel: 'Ipadala ang Inquiry',
+    readyNote: 'Handa na ang mensahe mo sa WhatsApp. Pindutin ang send doon.',
+    openWa: 'Buksan ang WhatsApp',
+    waGreeting: 'Hello Matt, nais kong magpadala ng tattoo inquiry:',
+    waIdeaLabel: 'Ideya',
+    waSizeLabel: 'Laki',
+    waStyleLabel: 'Estilo / Kulay',
+    waPlacementLabel: 'Placement',
+  },
+} as const;
+
+function MattStudioExhibition({
+  showcase,
+  onOpenLightbox,
+}: {
+  showcase: ClientWorkShowcase;
+  onOpenLightbox: (item: ProjectGalleryItem) => void;
+}) {
+  const [previewLang, setPreviewLang] = useState<'en' | 'fil'>('en');
+  const [sizeIdx, setSizeIdx] = useState<number>(1);
+  const [styleIdx, setStyleIdx] = useState<number>(0);
+
+  const emblemItem = showcase.galleryShowcase.items[0];
+  const activeCopy = MATT_STUDIO_PREVIEW_COPY[previewLang];
+  const selectedSize = activeCopy.sizes[sizeIdx];
+  const selectedStyle = activeCopy.styles[styleIdx];
+
+  const paletteColumns = [
+    { id: 'slate', bgClass: 'bg-[#283E40]' },
+    { id: 'ink', bgClass: 'bg-[#1A1A18]' },
+    { id: 'crimson', bgClass: 'bg-[#B53D2C]' },
+    { id: 'stone', bgClass: 'bg-[#E5E4DF]' },
+    { id: 'canvas', bgClass: 'bg-[#F1F1EE]' },
+  ];
+
+  return (
+    <div dir="ltr" className="space-y-6 sm:space-y-8 lg:space-y-10">
+      {/* Primary Interactive Live Web Product Stage */}
+      <div className="overflow-hidden rounded-[8px] bg-[#E5E4DF] p-4 sm:p-8 lg:p-10">
+        <div className="mx-auto max-w-[920px] overflow-hidden rounded-[10px] bg-[#F1F1EE] text-[#1A1A18] shadow-[0_24px_60px_-24px_rgba(26,26,24,0.22)] ring-1 ring-[#1A1A18]/8">
+          {/* Minimal Browser Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#1A1A18]/10 bg-[#EAEAE5] px-4 py-3 sm:px-6">
+            <div className="flex items-center gap-3">
+              <div className="flex items-center gap-1.5" aria-hidden="true">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#1A1A18]/15" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#1A1A18]/15" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#1A1A18]/15" />
+              </div>
+              <span className="text-[12px] tracking-[0.02em] text-[#555753]">
+                MATT STUDIO · Inquiry Portal
+              </span>
+            </div>
+
+            <div className="flex items-center gap-4">
+              {/* Working EN / FIL Switcher matching the real client portal */}
+              <div
+                role="group"
+                aria-label="MATT STUDIO preview language"
+                className="flex items-center gap-1 text-[11px] tracking-[0.06em] text-[#6E706A]"
+              >
+                <button
+                  type="button"
+                  onClick={() => setPreviewLang('en')}
+                  className={`cursor-pointer px-1.5 py-0.5 transition-colors ${
+                    previewLang === 'en'
+                      ? 'font-semibold text-[#1A1A18] underline underline-offset-4'
+                      : 'hover:text-[#1A1A18]'
+                  }`}
+                >
+                  EN
+                </button>
+                <span aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  onClick={() => setPreviewLang('fil')}
+                  className={`cursor-pointer px-1.5 py-0.5 transition-colors ${
+                    previewLang === 'fil'
+                      ? 'font-semibold text-[#1A1A18] underline underline-offset-4'
+                      : 'hover:text-[#1A1A18]'
+                  }`}
+                >
+                  FIL
+                </button>
+              </div>
+            </div>
+          </div>
+
+          {/* Live Portal Content Recreation */}
+          <div className="px-6 py-8 sm:px-12 sm:py-11">
+            {/* Centered Studio Emblem & Headline */}
+            <div className="flex flex-col items-center text-center">
+              <div className="h-20 w-20 overflow-hidden rounded-full bg-[#283E40] ring-1 ring-[#1A1A18]/12 shadow-[0_14px_30px_-14px_rgba(26,26,24,0.28)] sm:h-24 sm:w-24">
+                <img
+                  src={withBasePath('/assets/matt-studio/matt-studio-logo.png')}
+                  alt="MATT STUDIO emblem"
+                  referrerPolicy="no-referrer"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+
+              <p className="mt-4 text-[10.5px] uppercase tracking-[0.22em] text-[#6E706A]">
+                MATT STUDIO · {activeCopy.city}
+              </p>
+              <h3 className="mt-3 max-w-md text-[clamp(1.35rem,2.6vw,1.85rem)] font-normal leading-[1.24] tracking-[-0.025em] text-[#1A1A18] [text-wrap:balance]">
+                {activeCopy.heading}
+              </h3>
+              <p className="mt-2.5 max-w-md text-[13.5px] leading-[1.6] text-[#555753]">
+                {activeCopy.intro}
+              </p>
+            </div>
+
+            {/* Direct Instagram & WhatsApp Strip (Illustrative Showcase) */}
+            <div className="mx-auto mt-7 flex max-w-lg items-center justify-center gap-8 border-y border-[#1A1A18]/12 py-3 select-none">
+              <span className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#1A1A18]">
+                <span>Instagram</span>
+                <ArrowUpRight className="h-3.5 w-3.5 text-[#6E706A]" aria-hidden="true" />
+              </span>
+              <span aria-hidden="true" className="h-4 w-px bg-[#1A1A18]/15" />
+              <span className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#1A1A18]">
+                <span>WhatsApp</span>
+                <ArrowUpRight className="h-3.5 w-3.5 text-[#6E706A]" aria-hidden="true" />
+              </span>
+            </div>
+
+            {/* Structured Interactive Inquiry Grid Preview */}
+            <div className="mx-auto mt-7 grid max-w-2xl grid-cols-1 gap-5 sm:grid-cols-2">
+              <div className="space-y-1.5 sm:col-span-2">
+                <p className="text-[12px] font-medium text-[#1A1A18]">{activeCopy.q1}</p>
+                <div className="rounded-[6px] border border-[#1A1A18]/15 bg-[#EAEAE5]/55 px-3.5 py-2.5 text-[13px] text-[#555753]">
+                  {activeCopy.sampleIdea}
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <p className="text-[12px] font-medium text-[#1A1A18]">{activeCopy.q2}</p>
+                <div className="grid grid-cols-3 gap-1.5">
+                  {activeCopy.sizes.map((size, idx) => (
+                    <button
+                      key={size}
+                      type="button"
+                      onClick={() => setSizeIdx(idx)}
+                      className={`cursor-pointer rounded-[6px] border px-2 py-2 text-[12px] font-medium transition-colors ${
+                        sizeIdx === idx
+                          ? 'border-[#283E40] bg-[#283E40] text-[#F1F1EE]'
+                          : 'border-[#1A1A18]/15 bg-transparent text-[#555753] hover:border-[#1A1A18]/35'
+                      }`}
+                    >
+                      {size}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <p className="text-[12px] font-medium text-[#1A1A18]">{activeCopy.q3}</p>
+                <div className="grid grid-cols-2 gap-1.5">
+                  {activeCopy.styles.map((styleName, idx) => (
+                    <button
+                      key={styleName}
+                      type="button"
+                      onClick={() => setStyleIdx(idx)}
+                      className={`cursor-pointer rounded-[6px] border px-2.5 py-2 text-[12px] font-medium transition-colors ${
+                        styleIdx === idx
+                          ? 'border-[#283E40] bg-[#283E40] text-[#F1F1EE]'
+                          : 'border-[#1A1A18]/15 bg-transparent text-[#555753] hover:border-[#1A1A18]/35'
+                      }`}
+                    >
+                      {styleName}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between text-[12px]">
+                  <span className="font-medium text-[#1A1A18]">{activeCopy.q4}</span>
+                  <span className="text-[11px] text-[#6E706A]">{activeCopy.optional}</span>
+                </div>
+                <div className="rounded-[6px] border border-dashed border-[#1A1A18]/20 px-3.5 py-2 text-[12.5px] text-[#6E706A]">
+                  {activeCopy.attachLabel}
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <p className="text-[12px] font-medium text-[#1A1A18]">{activeCopy.q5}</p>
+                <div className="rounded-[6px] border border-[#1A1A18]/15 bg-[#EAEAE5]/55 px-3.5 py-2 text-[13px] text-[#555753]">
+                  {activeCopy.samplePlacement}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Lower Spread: Mobile WhatsApp Handoff View + Emblem & Palette Architecture */}
+      <div className="grid grid-cols-1 items-stretch gap-6 md:grid-cols-12 lg:gap-8">
+        {/* Left (5 cols): Mobile WhatsApp Message Handoff Preview */}
+        <div className="flex items-center justify-center rounded-[8px] bg-[#E8E7E1] p-6 sm:p-8 md:col-span-5">
+          <div className="w-full max-w-[270px] overflow-hidden rounded-[24px] bg-[#F1F1EE] p-5 text-[#1A1A18] shadow-[0_22px_50px_-18px_rgba(26,26,24,0.28)] ring-1 ring-[#1A1A18]/10">
+            <div className="mx-auto mb-5 h-1 w-12 rounded-full bg-[#1A1A18]/15" aria-hidden="true" />
+
+            <p className="text-[10px] uppercase tracking-[0.2em] text-[#6E706A]">
+              WhatsApp · Handoff
+            </p>
+            <p className="mt-2 text-[13.5px] leading-[1.45] text-[#1A1A18]">
+              {activeCopy.readyNote}
+            </p>
+
+            {/* Live Pre-Formatted Message Payload */}
+            <div className="mt-4 space-y-1.5 rounded-[8px] bg-[#E5E4DF]/75 p-3.5 text-[11.5px] leading-[1.55] text-[#323430]">
+              <p className="font-medium text-[#1A1A18]">{activeCopy.waGreeting}</p>
+              <p>
+                <span className="text-[#6E706A]">{activeCopy.waIdeaLabel}:</span>{' '}
+                {activeCopy.sampleIdea}
+              </p>
+              <p>
+                <span className="text-[#6E706A]">{activeCopy.waSizeLabel}:</span> {selectedSize}
+              </p>
+              <p>
+                <span className="text-[#6E706A]">{activeCopy.waStyleLabel}:</span> {selectedStyle}
+              </p>
+              <p>
+                <span className="text-[#6E706A]">{activeCopy.waPlacementLabel}:</span>{' '}
+                {activeCopy.samplePlacement}
+              </p>
+            </div>
+
+            <div className="mt-4 flex w-full items-center justify-center gap-1.5 rounded-[8px] bg-[#283E40] py-2.5 text-[12px] font-medium text-[#F1F1EE] select-none">
+              <span>{activeCopy.openWa}</span>
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </div>
+          </div>
+        </div>
+
+        {/* Right (7 cols): Studio Emblem & Unlabelled Brand Color Monoliths */}
+        <div className="flex flex-col overflow-hidden rounded-[8px] bg-[#283E40] md:col-span-7">
+          <div className="flex flex-1 flex-col items-center justify-center px-8 py-12">
+            {emblemItem ? (
+              <button
+                type="button"
+                data-cursor="inspect"
+                onClick={() => onOpenLightbox(emblemItem)}
+                aria-label={emblemItem.imageAlt}
+                className="group cursor-pointer rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F1F1EE]"
+              >
+                <img
+                  src={withBasePath(emblemItem.imageSrc)}
+                  alt={emblemItem.imageAlt}
+                  referrerPolicy="no-referrer"
+                  className="h-44 w-44 rounded-full object-contain shadow-[0_24px_56px_-18px_rgba(0,0,0,0.45)] transition-transform duration-300 ease-out group-hover:scale-[1.03] sm:h-52 sm:w-52"
+                />
+              </button>
+            ) : (
+              <img
+                src={withBasePath('/assets/matt-studio/matt-studio-logo.png')}
+                alt="MATT STUDIO circular tattoo studio emblem"
+                referrerPolicy="no-referrer"
+                className="h-44 w-44 rounded-full object-contain sm:h-52 sm:w-52"
+              />
+            )}
+          </div>
+
+          <div className="flex h-24 w-full sm:h-28">
+            {paletteColumns.map((col) => (
+              <div
+                key={col.id}
+                className={`h-full flex-1 transition-[flex-grow] duration-300 ease-out hover:flex-[1.55] ${col.bgClass}`}
+              />
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function ClientWorkModal({
   clients,
   activeClient,
@@ -503,7 +828,12 @@ export function ClientWorkModal({
                 </header>
 
                 {/* Art-Directed Exhibition Plates */}
-                {activeWork.presentationMode === 'calimera-coffee' ? (
+                {activeWork.presentationMode === 'matt-studio' ? (
+                  <MattStudioExhibition
+                    showcase={activeWork}
+                    onOpenLightbox={setLightboxItem}
+                  />
+                ) : activeWork.presentationMode === 'calimera-coffee' ? (
                   <CalimeraExhibition
                     showcase={activeWork}
                     onOpenLightbox={setLightboxItem}
@@ -544,7 +874,7 @@ export function ClientWorkModal({
                 >
                   {activeClient.logoSrc ? (
                     <img
-                      src={activeClient.logoSrc}
+                      src={withBasePath(activeClient.logoSrc)}
                       alt={activeClient.name}
                       referrerPolicy="no-referrer"
                       className="max-h-full max-w-full object-contain"
@@ -612,7 +942,7 @@ export function ClientWorkModal({
                 )}
 
                 <img
-                  src={lightboxItem.imageSrc}
+                  src={withBasePath(lightboxItem.imageSrc)}
                   alt={lightboxItem.imageAlt}
                   referrerPolicy="no-referrer"
                   className="max-h-[86vh] w-auto max-w-full rounded-[6px] object-contain"

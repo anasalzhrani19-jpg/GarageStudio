@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import type { ClientLogoEntry, HomepageCopy, Language } from '../content/homepageContent';
 import type { ClientWorkShowcase } from '../content/sitePagesContent';
+import { withBasePath } from '../utils/assetPath';
 import { HandwrittenClientsMark } from './HandwrittenStudioMark';
 import { ClientWorkModal } from './ClientWorkModal';
 
@@ -25,7 +26,7 @@ function ClientEmblem({ client }: { client: ClientLogoEntry }) {
       return (
         <div className="h-24 w-24 overflow-hidden rounded-full sm:h-[104px] sm:w-[104px]">
           <img
-            src={client.logoSrc}
+            src={withBasePath(client.logoSrc)}
             alt={client.name}
             referrerPolicy="no-referrer"
             draggable={false}
@@ -37,7 +38,7 @@ function ClientEmblem({ client }: { client: ClientLogoEntry }) {
 
     return (
       <img
-        src={client.logoSrc}
+        src={withBasePath(client.logoSrc)}
         alt={client.name}
         referrerPolicy="no-referrer"
         draggable={false}

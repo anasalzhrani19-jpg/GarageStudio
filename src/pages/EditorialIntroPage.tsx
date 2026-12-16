@@ -1,5 +1,6 @@
 import type { Language } from '../content/homepageContent';
 import type { PageRoute, SitePagesCopy } from '../content/sitePagesContent';
+import { withBasePath } from '../utils/assetPath';
 import { HandwrittenStudioMark } from '../components/HandwrittenStudioMark';
 
 interface EditorialIntroSectionProps {
@@ -109,7 +110,7 @@ export function EditorialIntroSection({
             {/* Position 1: Artwork 1 (replaces woman holding a book) */}
             <div className="aspect-[4/4.85] w-full overflow-hidden rounded-[14px] bg-[#64A7AD]">
               <img
-                src={intro.projectImages.col1.src}
+                src={withBasePath(intro.projectImages.col1.src)}
                 alt={intro.projectImages.col1.alt}
                 referrerPolicy="no-referrer"
                 draggable={false}
@@ -121,7 +122,7 @@ export function EditorialIntroSection({
             <div className="grid aspect-[4/4.85] grid-rows-[1fr_0.96fr] gap-3.5 sm:h-full">
               <div className="flex h-full w-full items-center justify-center overflow-hidden bg-transparent px-1 py-1">
                 <img
-                  src={intro.projectImages.col2Top.src}
+                  src={withBasePath(intro.projectImages.col2Top.src)}
                   alt={intro.projectImages.col2Top.alt}
                   referrerPolicy="no-referrer"
                   draggable={false}
@@ -130,7 +131,7 @@ export function EditorialIntroSection({
               </div>
               <div className="h-full w-full overflow-hidden rounded-[14px] bg-[#E3D3B8]">
                 <img
-                  src={intro.projectImages.col2Bottom.src}
+                  src={withBasePath(intro.projectImages.col2Bottom.src)}
                   alt={intro.projectImages.col2Bottom.alt}
                   referrerPolicy="no-referrer"
                   draggable={false}
@@ -142,7 +143,7 @@ export function EditorialIntroSection({
             {/* Position 4: Blue sushi table artwork */}
             <div className="aspect-[4/4.85] w-full overflow-hidden rounded-[14px] bg-[#69B3E7]">
               <img
-                src={intro.projectImages.col3.src}
+                src={withBasePath(intro.projectImages.col3.src)}
                 alt={intro.projectImages.col3.alt}
                 referrerPolicy="no-referrer"
                 draggable={false}
@@ -154,7 +155,7 @@ export function EditorialIntroSection({
             <div className="grid aspect-[4/4.85] grid-rows-[1.68fr_1fr] gap-3.5 sm:h-full">
               <div className="h-full w-full overflow-hidden rounded-[14px] bg-[#F5D839]">
                 <img
-                  src={intro.projectImages.col4Top.src}
+                  src={withBasePath(intro.projectImages.col4Top.src)}
                   alt={intro.projectImages.col4Top.alt}
                   referrerPolicy="no-referrer"
                   draggable={false}
@@ -163,7 +164,7 @@ export function EditorialIntroSection({
               </div>
               <div className="aspect-[584/462] h-full max-w-full justify-self-end overflow-hidden rounded-[14px] bg-[#E8B7C8]">
                 <img
-                  src={intro.projectImages.col4Bottom.src}
+                  src={withBasePath(intro.projectImages.col4Bottom.src)}
                   alt={intro.projectImages.col4Bottom.alt}
                   referrerPolicy="no-referrer"
                   draggable={false}

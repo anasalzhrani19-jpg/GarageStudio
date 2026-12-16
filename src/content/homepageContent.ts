@@ -6,7 +6,7 @@ export type ClientMarkId =
   | 'nawa-louz'
   | 'nafh'
   | 'calmera'
-  | 'slot-4';
+  | 'matt-studio';
 
 export type ClientTokenShape = 'portrait' | 'landscape' | 'square' | 'tall';
 
@@ -194,14 +194,15 @@ export const HOMEPAGE_CONTENT: Record<Language, HomepageCopy> = {
           accentColor: '#FAF6EE',
         },
         {
-          id: 'client-slot-6',
-          markId: 'slot-4',
-          name: 'Client 06',
-          swatchCode: '06 · OLIVE LEAF',
+          id: 'client-matt-studio',
+          markId: 'matt-studio',
+          name: 'MATT STUDIO',
+          swatchCode: '06 · DEEP SLATE',
+          logoSrc: '/assets/matt-studio/matt-studio-logo.png',
           shape: 'tall',
-          bgColor: '#788652',
-          fgColor: '#F6F3E8',
-          accentColor: '#F0DA85',
+          bgColor: '#283E40',
+          fgColor: '#F1F1EE',
+          accentColor: '#E5C5B5',
         },
       ],
     },
@@ -313,14 +314,15 @@ export const HOMEPAGE_CONTENT: Record<Language, HomepageCopy> = {
           accentColor: '#FAF6EE',
         },
         {
-          id: 'client-slot-6',
-          markId: 'slot-4',
-          name: 'عميل ٠٦',
-          swatchCode: '06 · OLIVE LEAF',
+          id: 'client-matt-studio',
+          markId: 'matt-studio',
+          name: 'مات ستوديو',
+          swatchCode: '06 · DEEP SLATE',
+          logoSrc: '/assets/matt-studio/matt-studio-logo.png',
           shape: 'tall',
-          bgColor: '#788652',
-          fgColor: '#F6F3E8',
-          accentColor: '#F0DA85',
+          bgColor: '#283E40',
+          fgColor: '#F1F1EE',
+          accentColor: '#E5C5B5',
         },
       ],
     },

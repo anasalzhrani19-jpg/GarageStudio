@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import type { Language } from '../content/homepageContent';
+import { withBasePath } from '../utils/assetPath';
 import { HandwrittenStudioMark } from './HandwrittenStudioMark';
 
 interface StudioIntroCurtainProps {
@@ -43,7 +44,7 @@ export function StudioIntroCurtain({ lang, brandName, tagline }: StudioIntroCurt
             className="flex h-36 w-36 items-center justify-center overflow-hidden rounded-full bg-[#F4EBDC] p-3 ring-[6px] ring-[#EBC85A] shadow-2xl sm:h-44 sm:w-44"
           >
             <img
-              src="/assets/aistudio/__________9e973425.jpeg"
+              src={withBasePath('/assets/aistudio/__________9e973425.jpeg')}
               alt={brandName}
               referrerPolicy="no-referrer"
               className="h-[88%] w-[88%] object-contain brightness-[1.08] contrast-[1.07] saturate-[1.04] mix-blend-multiply"

@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import type { HomepageCopy } from '../content/homepageContent';
+import { withBasePath } from '../utils/assetPath';
 import { HeroBackdropCanvas } from './HeroBackdropCanvas';
 
 interface HeroStageProps {
@@ -94,7 +95,7 @@ export function HeroStage({
 
           <div className="relative z-10 flex h-[75%] w-[75%] items-center justify-center overflow-hidden rounded-full bg-[#F4EBDC] p-3 ring-2 ring-[#3B5F9E]/25 sm:p-5">
             <img
-              src="/assets/aistudio/__________9e973425.jpeg"
+              src={withBasePath('/assets/aistudio/__________9e973425.jpeg')}
               alt={copy.hero.logoAlt}
               referrerPolicy="no-referrer"
               className="h-[88%] w-[88%] select-none object-contain brightness-[1.08] contrast-[1.07] saturate-[1.04] mix-blend-multiply"

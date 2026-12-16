@@ -2,7 +2,11 @@ import type { Language } from './homepageContent';
 
 export type PageRoute = 'home' | 'intro' | 'contact';
 
-export type PresentationMode = 'spatial-identity' | 'editorial-gallery' | 'calimera-coffee';
+export type PresentationMode =
+  | 'spatial-identity'
+  | 'editorial-gallery'
+  | 'calimera-coffee'
+  | 'matt-studio';
 
 export interface ProjectGalleryItem {
   id: string;
@@ -368,6 +372,30 @@ export const SITE_PAGES_CONTENT: Record<Language, SitePagesCopy> = {
           ],
         },
       },
+      {
+        id: 'matt-studio-inquiry',
+        clientId: 'client-matt-studio',
+        categoryLabel: 'Web Experience & Client Inquiry System',
+        presentationMode: 'matt-studio',
+        title: 'MATT STUDIO',
+        titleIsRtl: false,
+        oneLiner:
+          'Bilingual EN / FIL tattoo inquiry portal built for a Jeddah studio — pairing a calm intake form with direct WhatsApp message handoff and Instagram integration.',
+        galleryShowcase: {
+          zoomHint: 'Inspect visual',
+          closeLabel: 'Close',
+          items: [
+            {
+              id: 'matt-studio-emblem',
+              tabLabel: '01 · Studio Emblem',
+              title: 'MATT STUDIO Emblem',
+              caption: 'Circular studio seal in muted slate-teal and warm cream.',
+              imageSrc: '/assets/matt-studio/matt-studio-logo.png',
+              imageAlt: 'MATT STUDIO circular tattoo studio emblem',
+            },
+          ],
+        },
+      },
     ],
     contact: {
       kicker: 'Contact',
@@ -668,6 +696,30 @@ export const SITE_PAGES_CONTENT: Record<Language, SitePagesCopy> = {
               imageSrc: '/assets/calimera/page-6.png',
               imageAlt:
                 'كوب قهوة مثلجة شفاف يحمل شعار كاليميرا الأبيض وخطوط الهوية الجانبية',
+            },
+          ],
+        },
+      },
+      {
+        id: 'matt-studio-inquiry',
+        clientId: 'client-matt-studio',
+        categoryLabel: 'تجربة ويب ونظام طلبات عملاء',
+        presentationMode: 'matt-studio',
+        title: 'MATT STUDIO · مات ستوديو',
+        titleIsRtl: false,
+        oneLiner:
+          'نموذج حجز واستفسار ثنائي اللغة (EN / FIL) صُمم لعميل في جدة — يجمع تفاصيل التاتو ويربطها مباشرة بمحادثة واتساب جاهزة وحساب إنستغرام.',
+        galleryShowcase: {
+          zoomHint: 'استعراض الشعار',
+          closeLabel: 'إغلاق',
+          items: [
+            {
+              id: 'matt-studio-emblem',
+              tabLabel: '٠١ · شعار الاستوديو',
+              title: 'شعار MATT STUDIO',
+              caption: 'الشعار الدائري الرسمي للاستوديو.',
+              imageSrc: '/assets/matt-studio/matt-studio-logo.png',
+              imageAlt: 'الشعار الدائري الرسمي لاستوديو MATT STUDIO',
             },
           ],
         },
