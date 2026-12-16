@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/GarageStudio/',
+    base: process.env.GITHUB_PAGES === 'true' ? '/GarageStudio/' : '/',
     plugins: [
       react(),
       tailwindcss(),
